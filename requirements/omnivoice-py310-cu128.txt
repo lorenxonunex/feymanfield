@@ -1,0 +1,16 @@
+# OmniVoice isolated runtime dependencies (from vendor/omnivoice/pyproject.toml).
+# CUDA wheels match the tested local runtime; install inside data/omnivoice_runtime/.venv.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.7.0+cu128
+torchaudio==2.7.0+cu128
+transformers>=5.3.0
+accelerate
+pydub
+gradio
+tensorboardX
+webdataset
+numpy
+soundfile
+librosa
+num2words
+-e ./vendor/omnivoice

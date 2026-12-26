@@ -1,0 +1,18 @@
+.audio-menu-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;font-size:12px}
+.audio-menu-chevron{color:var(--muted);transition:transform .18s ease}
+.audio-menu-toggle.expanded .audio-menu-chevron{transform:rotate(180deg)}
+.audio-submenu{display:grid;gap:3px;margin:0 0 4px 12px;padding-left:9px;border-left:1px solid var(--line)}
+.audio-submenu[hidden]{display:none}
+.video-menu-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;font-size:12px}
+.video-menu-chevron{color:var(--muted);transition:transform .18s ease}
+.video-menu-toggle.expanded .video-menu-chevron{transform:rotate(180deg)}
+.video-submenu{display:grid;gap:3px;margin:0 0 4px 12px;padding-left:9px;border-left:1px solid var(--line)}
+.video-submenu[hidden]{display:none}
+.video-submenu .workflow-nav{width:100%;font-size:12px}
+.audio-subnav{width:100%;padding:9px 10px;border:0;border-radius:8px;background:transparent;color:var(--muted);text-align:left;font:inherit;font-size:12px;cursor:pointer}
+.audio-subnav:hover,.audio-subnav.selected{background:var(--panel2);color:var(--accent)}
+.audio-module-panel{display:flex;align-items:center;gap:18px;max-width:900px;min-height:150px}
+.audio-module-icon{display:grid;place-items:center;width:56px;height:56px;flex:none;border-radius:16px;background:#252d1b;color:var(--accent);font-size:28px}
+.audio-module-panel h3{margin:0 0 8px;font-size:20px}
+.audio-module-panel p{color:var(--muted);line-height:1.6}
+@media(max-width:900px){.sidebar{position:relative;z-index:40}.audio-menu-toggle,.video-menu-toggle{justify-content:center;padding:12px 4px}.audio-menu-toggle>span:first-child,.video-menu-toggle>span:first-child{font-size:0}.audio-menu-toggle>span:first-child:first-letter{font-size:18px}.video-menu-toggle>span:first-child:first-letter{font-size:18px}.audio-menu-chevron,.video-menu-chevron{display:none}.audio-submenu,.video-submenu{position:absolute;z-index:60;left:62px;min-width:190px;margin-top:-4px;padding:7px;border:1px solid var(--line);border-radius:10px;background:var(--panel);box-shadow:0 16px 35px #0009}.audio-subnav,.video-submenu .workflow-nav{font-size:11px}}

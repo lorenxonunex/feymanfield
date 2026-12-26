@@ -1,0 +1,155 @@
+.fsp-project-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: rgba(18, 22, 30, 0.92);
+  border: 1px solid rgba(216, 255, 87, 0.25);
+}
+
+.fsp-project-bar-left,
+.fsp-project-bar-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.fsp-badge {
+  background: rgba(216, 255, 87, 0.14);
+  color: #d8ff57;
+  border: 1px solid rgba(216, 255, 87, 0.35);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.fsp-select,
+.fsp-input {
+  background: #0f131b;
+  color: #eef3fb;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9px;
+  padding: 6px 10px;
+  font-size: 0.83rem;
+}
+
+.fsp-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #eef3fb;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9px;
+  padding: 6px 11px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.fsp-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.fsp-btn-primary {
+  background: #d8ff57;
+  color: #0e1217;
+  border-color: #d8ff57;
+}
+
+.fsp-btn-success {
+  background: #1fe38c;
+  color: #081812;
+  border-color: #1fe38c;
+}
+
+.fsp-finish-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 14px 4px 28px;
+}
+
+.fsp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 14px;
+}
+
+.fsp-card {
+  background: rgba(18, 22, 30, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.fsp-card h3 {
+  margin: 0;
+  font-size: 0.96rem;
+  color: #f4f7fc;
+}
+
+.fsp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.8rem;
+  color: #aeb8ca;
+}
+
+.fsp-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.fsp-timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.fsp-clip-row {
+  background: #0e121a;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 11px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.fsp-clip-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+}
+
+.fsp-clip-controls {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+}
+
+@media (max-width: 720px) {
+  .fsp-clip-controls {
+    grid-template-columns: 1fr;
+  }
+}
+
+.fsp-final-video {
+  width: 100%;
+  max-height: 400px;
+  border-radius: 12px;
+  background: #000;
+}

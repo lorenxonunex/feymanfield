@@ -1,0 +1,10 @@
+# FeymanField primary engine runtime (Python 3.10 + CUDA 12.8).
+# Install this file only inside vendor/feyman-engine/app/env.
+-r requirements/engine-py310-cu128.lock
+
+# The other services use separate Python/CUDA environments. Do not merge them
+# into this environment; install their manifests separately:
+#   MCP:       requirements/mcp-py312.lock
+#   OmniVoice: requirements/omnivoice-py310-cu128.txt
+#   Prompt LLM: requirements/prompt-llm-py310.lock
+#   RTX VSR:   requirements/rtx-vsr-py312-cu132.lock

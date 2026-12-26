@@ -1,0 +1,60 @@
+/* Cursos IA (KDP a Color + Video Híbrido 1080p) */
+.ai-courses-view.active { display: flex; flex-direction: column; gap: 18px; }
+.aic-panel { background: rgba(18, 22, 34, 0.88); border: 1px solid rgba(255, 255, 255, 0.09); border-radius: 16px; padding: 20px; }
+.aic-step-title { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 1.05rem; }
+.aic-step-num { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; background: linear-gradient(135deg, #0ea5e9, #6366f1); color: #fff; font-weight: 700; font-size: 0.85rem; }
+.aic-seed-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.aic-seed-row input { flex: 1 1 320px; }
+.aic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 12px; }
+.aic-field { display: flex; flex-direction: column; gap: 6px; }
+.aic-field label { font-size: 0.82rem; color: #b7c3d9; font-weight: 600; }
+.aic-field input, .aic-field select { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.12); background: rgba(10,14,24,0.85); color: #f1f5f9; }
+.aic-voice-row { display: flex; gap: 8px; align-items: center; }
+.aic-voice-row select { flex: 1; }
+.aic-voice-drawer { margin-top: 12px; padding: 14px; border-radius: 12px; border: 1px dashed rgba(56, 189, 248, 0.45); background: rgba(14, 165, 233, 0.07); }
+.aic-voice-preview { width: 100%; height: 34px; margin-top: 6px; }
+
+.aic-ideas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 16px; }
+.aic-idea-card { cursor: pointer; padding: 16px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.1); background: rgba(12, 16, 28, 0.9); transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; display: flex; flex-direction: column; gap: 8px; }
+.aic-idea-card:hover { transform: translateY(-2px); border-color: rgba(56, 189, 248, 0.55); }
+.aic-idea-card.selected { border-color: #38bdf8; box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.28); background: rgba(14, 34, 58, 0.72); }
+.aic-idea-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.aic-badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; background: rgba(14, 165, 233, 0.18); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.3); }
+.aic-selected-pill { font-size: 0.75rem; font-weight: 700; color: #34d399; }
+.aic-idea-card h4 { margin: 0; font-size: 1rem; color: #f8fafc; }
+.aic-idea-sub { margin: 0; font-size: 0.85rem; color: #94a3b8; }
+.aic-idea-promise, .aic-idea-aud { margin: 0; font-size: 0.82rem; color: #cbd5e1; }
+.aic-idea-mods { margin: 4px 0 0 16px; padding: 0; font-size: 0.79rem; color: #94a3b8; display: flex; flex-direction: column; gap: 3px; }
+.aic-idea-bonus { margin-top: auto; padding-top: 8px; border-top: 1px solid rgba(255,255,255,0.07); font-size: 0.78rem; color: #fcd34d; }
+
+.aic-ws-card { background: rgba(16, 20, 34, 0.94); border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 18px; }
+.aic-ws-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+.aic-ws-header h3 { margin: 8px 0 4px; font-size: 1.3rem; }
+.aic-ws-meta { display: flex; flex-direction: column; gap: 6px; font-size: 0.85rem; color: #cbd5e1; background: rgba(255,255,255,0.04); padding: 12px 14px; border-radius: 12px; }
+.aic-actions-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.aic-progress-wrap { display: flex; flex-direction: column; gap: 8px; }
+.aic-progress-bar { width: 100%; height: 10px; border-radius: 999px; background: rgba(255,255,255,0.08); overflow: hidden; }
+.aic-progress-fill { height: 100%; background: linear-gradient(90deg, #0ea5e9, #34d399); transition: width 0.35s ease; }
+.aic-progress-text { font-size: 0.86rem; color: #cbd5e1; }
+.aic-error-box { padding: 10px 12px; border-radius: 10px; background: rgba(239, 68, 68, 0.14); border: 1px solid rgba(239, 68, 68, 0.4); color: #fca5a5; font-size: 0.85rem; }
+
+.aic-deliverables { padding: 16px; border-radius: 14px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.28); display: flex; flex-direction: column; gap: 14px; }
+.aic-deliverables h4 { margin: 0; color: #6ee7b7; }
+.aic-media-preview { display: flex; gap: 16px; flex-wrap: wrap; align-items: flex-start; }
+.aic-cover-thumb { width: 170px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.18); box-shadow: 0 8px 24px rgba(0,0,0,0.4); }
+.aic-video-player { flex: 1 1 360px; max-width: 640px; border-radius: 12px; background: #000; border: 1px solid rgba(255,255,255,0.14); }
+.aic-download-grid { display: flex; gap: 10px; flex-wrap: wrap; }
+.aic-dl-btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-size: 0.86rem; font-weight: 600; background: rgba(255,255,255,0.08); color: #f8fafc; border: 1px solid rgba(255,255,255,0.14); }
+.aic-dl-btn.primary { background: linear-gradient(135deg, #0ea5e9, #2563eb); border-color: transparent; color: #fff; }
+
+.aic-modules-list { display: flex; flex-direction: column; gap: 8px; }
+.aic-module-item { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px 14px; }
+.aic-module-item summary { cursor: pointer; font-size: 0.92rem; color: #f1f5f9; }
+.aic-module-body { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; font-size: 0.86rem; color: #cbd5e1; }
+.aic-prompt-preview pre { margin: 6px 0 0; padding: 10px 12px; border-radius: 8px; background: rgba(7, 11, 22, 0.95); color: #bae6fd; white-space: pre-wrap; font-size: 0.82rem; border: 1px solid rgba(56, 189, 248, 0.25); }
+.aic-narration-preview { white-space: pre-wrap; color: #94a3b8; font-size: 0.82rem; line-height: 1.5; }
+
+.aic-history-list { display: flex; flex-direction: column; gap: 8px; }
+.aic-history-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); flex-wrap: wrap; }
+.aic-history-row small { display: block; margin-top: 2px; }
+.aic-history-actions { display: flex; gap: 8px; }

@@ -1,0 +1,218 @@
+/* Estudio de Novelas / EL UMBRAL */
+.novel-view {
+  padding: 20px 24px 48px;
+  max-width: 1360px;
+  margin: 0 auto;
+}
+.nov-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.nov-header h2 {
+  margin: 0 0 4px;
+  font-size: 1.55rem;
+}
+.nov-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.nov-toolbar select,
+.nov-toolbar input {
+  background: rgba(15, 23, 38, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: #f1f5f9;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 0.88rem;
+}
+.nov-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.nov-tab {
+  background: rgba(18, 28, 46, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  color: #cbd5e1;
+  border-radius: 10px;
+  padding: 9px 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.nov-tab.active {
+  background: linear-gradient(135deg, rgba(16, 168, 116, 0.28), rgba(14, 148, 214, 0.28));
+  border-color: rgba(45, 212, 191, 0.65);
+  color: #ffffff;
+}
+.nov-panel {
+  background: rgba(14, 21, 35, 0.82);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+.nov-panel h3 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+  color: #e2e8f0;
+}
+.nov-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 14px;
+}
+.nov-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+.nov-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.nov-field label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #94a3b8;
+}
+.nov-field input,
+.nov-field select,
+.nov-field textarea {
+  background: rgba(10, 16, 28, 0.92);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  color: #f1f5f9;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  line-height: 1.48;
+}
+.nov-field textarea {
+  resize: vertical;
+}
+.nov-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+}
+.nov-badge.canon {
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.5);
+}
+.nov-badge.propuesta {
+  background: rgba(56, 189, 248, 0.18);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.45);
+}
+.nov-badge.reservado {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.45);
+}
+.nov-badge.borrador {
+  background: rgba(148, 163, 184, 0.18);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+.nov-card {
+  background: rgba(10, 16, 28, 0.75);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 12px;
+  padding: 14px;
+}
+.nov-ep-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.nov-ep-pill {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: #e2e8f0;
+  border-radius: 10px;
+  padding: 8px 13px;
+  font-size: 0.84rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.nov-ep-pill.active {
+  border-color: #2dd4bf;
+  background: rgba(20, 184, 166, 0.16);
+}
+.nov-sheet-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 10px;
+}
+.nov-manuscript {
+  width: 100%;
+  min-height: 460px;
+  background: #0b111e;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: #f1f5f9;
+  border-radius: 12px;
+  padding: 18px 20px;
+  font-family: Georgia, "Liberation Serif", serif;
+  font-size: 1.02rem;
+  line-height: 1.72;
+}
+.nov-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+}
+.nov-progress {
+  height: 8px;
+  background: rgba(148, 163, 184, 0.18);
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 10px 0 6px;
+}
+.nov-progress > div {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #0ea5e9);
+  transition: width 0.3s ease;
+}
+.nov-audit-box {
+  background: rgba(12, 24, 38, 0.9);
+  border: 1px solid rgba(45, 212, 191, 0.35);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-top: 14px;
+}
+.nov-audit-box h4 {
+  margin: 0 0 8px;
+  color: #5eead4;
+}
+.nov-list-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  margin-bottom: 8px;
+}

@@ -1,0 +1,74 @@
+{
+  "model": {
+    "name": "H3 Singularity — GGUF Q4_K_M",
+    "architecture": "minimax_h3",
+    "minimax_h3_model_id": "minimax_h3_singularity",
+    "minimax_h3_qkv_layout": "grouped",
+    "minimax_h3_text_encoder_default": "gguf_q2_k",
+    "minimax_h3_text_encoder_variants": {
+      "gguf_q2_k": {
+        "name": "GGUF Q2_K (shared, low RAM)",
+        "URLs": [
+          "https://huggingface.co/DeepBeepMeep/MiniMax-H3/resolve/fec7846aef352e58a1cfb699455e3d104281e68b/Qwen3-VL-32B-Instruct/qwen3vl-32B-MiniMax-H3-Q2_K.gguf"
+        ]
+      }
+    },
+    "text_encoder_folder": "minimax_h3",
+    "text_encoder_quantization": "int8",
+    "attention": {"<89": "sdpa"},
+    "minimax_h3_checkpoint_requirements": {
+      "compressed_modulation": true,
+      "adaln_curve_grid": 1025,
+      "time_embed_dim": 8,
+      "quantization_format": "gguf",
+      "convrot": false,
+      "convrot_group_size": null,
+      "qkv_layout": "grouped"
+    },
+    "minimax_h3_import_profile": {
+      "status": "verified",
+      "file_format": "gguf",
+      "quantization_format": "gguf",
+      "gguf_quant_types": ["Q4_K"],
+      "compressed_modulation": true,
+      "adaln_curve_grid": 1025,
+      "time_embed_dim": 8,
+      "qkv_layout": "grouped",
+      "qkv_layout_selection": "grouped",
+      "native_workflow": "fl2va",
+      "supports_references": false,
+      "architectures": ["minimax_h3"],
+      "sampling_profile": "standard",
+      "sampler": "euler",
+      "default_steps": 20,
+      "min_steps": 2,
+      "max_steps": 50,
+      "video_shift": 12,
+      "audio_shift": 3,
+      "baked_turbo": false,
+      "fused_turbo": false,
+      "minimax_h3_sampler": "euler"
+    },
+    "description": "MiniMax H3 Singularity community derivative, GGUF Q4_K_M (11.6 GB). Verified as a joint audio/video H3 checkpoint for text-to-video; uses the shared H3 encoder and VAE assets.",
+    "selector_help": "Q4_K_M GGUF — text-to-video H3 Singularity checkpoint. Standard 20-step recipe.",
+    "URLs": [
+      "https://huggingface.co/Abiray/MiniMax-H3-Singularity-GGUF/resolve/9ed6df1/Minimax-H3-Singularity-Q4_K_M.gguf"
+    ],
+    "source_repo": "https://huggingface.co/Abiray/MiniMax-H3-Singularity-GGUF",
+    "source_revision": "9ed6df1",
+    "model_size_gb": 11.6,
+    "license_name": "MiniMax H3 Community License Agreement",
+    "license_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE"
+  },
+  "prompt": "A cinematic medium shot of a traveler standing on a windswept overlook at sunrise. The camera slowly arcs around them as their coat moves naturally in the breeze. Distant birds and soft wind are audible, and the traveler says, \"We made it.\"",
+  "num_inference_steps": 20,
+  "video_length": 124,
+  "sliding_window_size": 345,
+  "sliding_window_overlap": 18,
+  "sliding_window_discard_last_frames": 0,
+  "resolution": "864x480",
+  "guidance_scale": 1.0,
+  "image_prompt_type": "",
+  "minimax_h3_references": [],
+  "minimax_h3_reference_detail": "match"
+}

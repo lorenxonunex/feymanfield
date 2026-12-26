@@ -1,0 +1,50 @@
+# Local user state, credentials, references and generated media
+/data/**
+!/data/.gitkeep
+
+/GEMINI.md
+/models/**
+!/models/.gitkeep
+/logs/**
+!/logs/.gitkeep
+**/.env
+**/.env.*
+**/*token*.json
+**/*secret*.json
+**/*.pem
+**/*.key
+
+# Local Python distributions and heavyweight runtime binaries
+**/.venv/
+**/env/
+/vendor/python/
+/vendor/feyman-engine/app/ffmpeg_bins/
+/vendor/feyman-engine/app/ckpts
+/vendor/feyman-engine/app/loras
+/vendor/maestro/app/ckpts/
+
+# Downloaded weights and compiled model artifacts
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.gguf
+*.onnx
+pytorch_model*.bin
+diffusion_pytorch_model*.bin
+
+# Python and editor output
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+
+# Private local settings and engine preferences
+/settings/settings.local.json
+/vendor/feyman-engine/app/wgp_config.json
+*.bin
+*.engine
+*.plan
+*.tflite
+*.h5
+*.pb

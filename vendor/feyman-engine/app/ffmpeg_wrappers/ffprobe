@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+WRAPPER_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+BIN_DIR="${WRAPPER_DIR%/ffmpeg_wrappers}/ffmpeg_bins"
+export LD_LIBRARY_PATH="$BIN_DIR${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$BIN_DIR/ffprobe" "$@"

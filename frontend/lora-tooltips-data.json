@@ -1,0 +1,424 @@
+{
+  "mmh3-mpov.safetensors": {
+    "title": "MiniMax H3 · Male POV (MPOV)",
+    "base_model": "MiniMax H3",
+    "description": "Cámara en primera persona (POV) desde el punto de vista masculino para videos en MiniMax H3.",
+    "triggers": [
+      "mpov",
+      "first-person perspective pov video"
+    ],
+    "weight": "0.7 – 1.0"
+  },
+  "nudify_xl_lite.safetensors": {
+    "title": "Nudify XL: Better Bodies",
+    "base_model": "SDXL 1.0",
+    "description": "breastInClass -> nudify XL. Are you enjoying fine breasts and perverting the life work of science researchers? Consider donating a dollar to the cause. Anything is appreciated :) tl;dr: Nude female frontals. Shapely breasts with small nipples. Strips away...",
+    "triggers": [
+      "large breasts",
+      "nude"
+    ],
+    "weight": ""
+  },
+  "mmh3-fpov-000160 (1).safetensors": {
+    "title": "MiniMax H3 · Female POV (FPOV)",
+    "base_model": "MiniMax H3",
+    "description": "Cámara en primera persona (POV) desde el punto de vista femenino para videos en MiniMax H3.",
+    "triggers": [
+      "fpov",
+      "first-person perspective pov video"
+    ],
+    "weight": "0.7 – 1.0"
+  },
+  "deepthroat_v02_unknown.safetensors": {
+    "title": "Daring's Deepthroat H3/LTX2.3",
+    "base_model": "MiniMax H3",
+    "description": "LTX2.3/MiniMax Free Generation! I turned off generation charging. I didn't know it was on must have been a autojoin thing. I may start doing early release just to help cover some small costs but not per generation. Deepthroat What's new Rank 16.... 1/4 the...",
+    "triggers": [],
+    "weight": ""
+  },
+  "3dreal-strong-v2_unknown.safetensors": {
+    "title": "3DREAL strong v2 UNKNOWN",
+    "base_model": "unknown",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "qwen-image-lightning-4steps-v1.0_qwen-image.safetensors": {
+    "title": "Qwen-Image-Edit",
+    "base_model": "Qwen",
+    "description": "We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling precise text...",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx-2.3-22b-ic-lora-ingredients-0.9_ltx23-ic.safetensors": {
+    "title": "ltx 2.3 22b ic lora ingredients 0.9 LTX23 IC",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx2.5-cq-enhancer-lora-for-images-rank128_ltx25-image.safetensors": {
+    "title": "ltx2.5 CQ enhancer lora for images rank128 LTX25 IMAGE",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx23_surfaces_v1_ltx23.safetensors": {
+    "title": "ltx23 surfaces v1 LTX23",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "dr34ml4y_ltxxx_v2_ltx23-nsfw.safetensors": {
+    "title": "DR34ML4Y - All-In-One NSFW (H3/WAN/LTX2)",
+    "base_model": "LTXV 2.3",
+    "description": "D R 34 M L 4Y by D R 3 4 M S C 4 P E This LoRA, incredibly , manages to handle ALL of our specialty LoRA concepts - Double/Single Blowjobs, Missionary, Reverse (and regular) Cowgirl, Doggy, wrapped in one model! It obeys very well and is largely extremely...",
+    "triggers": [
+      "m15510n4ry",
+      "bl0wj0b",
+      "d0ubl3_bj",
+      "d0gg1e",
+      "c0wg1rl",
+      "r3v3rs3_c0wg1rl"
+    ],
+    "weight": ""
+  },
+  "ltx-2.3-22b-distilled-lora-384_ltx23.safetensors": {
+    "title": "LTX-2.3",
+    "base_model": "LTXV 2.3",
+    "description": "This is not my model. Don't ask me questions. I don't know the answers. Go to the official LTX-2.3 HuggingFace repo for answers. I've only uploaded the model here as a way to tag the videos I generate with it. It will most likely be taken down once the...",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx-2.3-22b-distilled-lora-1.1_fro90_ceil72_condsafe.safetensors": {
+    "title": "ltx 2.3 22b distilled lora 1.1 fro90 ceil72 condsafe",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx23_edit_anything_global_rank128_v1_9000steps_adamw.safetensors": {
+    "title": "LTX-LoRAs",
+    "base_model": "LTX-2.3 (detected from repo name/tags)",
+    "description": "# LoRAs for LTX 2.3 Here I will share some LoRAs that I trained for **LTX 2.3**. These LoRAs may cover different use cases over time, so this repository is not limited to inpainting only. ## Models | File | Description | |---|---| |...",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx-2.3-ltx2-better-nsfw-motion_ltx23-nsfw.safetensors": {
+    "title": "H3 - LTX 2.3 - LTX2 better NSFW motion",
+    "base_model": "LTXV 2.3",
+    "description": "You can make money with my models. Sell what you generate, use it in paid work, run it on paid services, merge it, sell the merge all of it, no permission needed. Credit is appreciated but never required. New releases might have a short early access window...",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx2.3_dmd_reshaped_r256_ltx23.safetensors": {
+    "title": "LTX2.3 DMD reshaped r256 LTX23",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx-2.3-22b-distilled-lora-c72_videoonly_ltx23.safetensors": {
+    "title": "ltx 2.3 22b distilled lora c72 VIDEOONLY LTX23",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx-2.3-22b-ic-lora-union-control-ref0.5_ltx23-ic.safetensors": {
+    "title": "ltx 2.3 22b ic lora union control ref0.5 LTX23 IC",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx2.5-cq-enhancer-lora-v2_ltx25.safetensors": {
+    "title": "ltx2.5 CQ enhancer lora V2 LTX25",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx2_3_nsfw_furry_concat_v2_2_ltx23-nsfw.safetensors": {
+    "title": "LTX 2/2.3 [I2V] NSFW (+furry) - Multi purpose sex lora",
+    "base_model": "LTXV 2.3",
+    "description": "Minimax H3 version (better at t2v) About the merge versions The merge versions have both versions of the LoRA combined into a larger LoRA. With differing strengths. I originally tuned the v1 x0.4, v2 x1.0 for nvfp4 ltx 2.3, however after further testing, I...",
+    "triggers": [],
+    "weight": ""
+  },
+  "dr34ml4y_ltxxx_v1_ltx23-nsfw.safetensors": {
+    "title": "DR34ML4Y - All-In-One NSFW (H3/WAN/LTX2)",
+    "base_model": "LTXV 2.3",
+    "description": "D R 34 M L 4Y by D R 3 4 M S C 4 P E This LoRA, incredibly , manages to handle ALL of our specialty LoRA concepts - Double/Single Blowjobs, Missionary, Reverse (and regular) Cowgirl, Doggy, wrapped in one model! It obeys very well and is largely extremely...",
+    "triggers": [
+      "m15510n4ry",
+      "bl0wj0b",
+      "d0ubl3_bj",
+      "d0gg1e",
+      "c0wg1rl",
+      "r3v3rs3_c0wg1rl"
+    ],
+    "weight": ""
+  },
+  "ltx-2.3-id-lora-talkvid-3k_ltx23.safetensors": {
+    "title": "ltx 2.3 id lora talkvid 3k LTX23",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx23_nsfw_helper_multi_concept_lora_v1_ltx23-nsfw.safetensors": {
+    "title": "ltx23 nsfw helper multi concept lora v1 LTX23 NSFW",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "breastexpansion-ltx23-v1-brstgrw_ltx23.safetensors": {
+    "title": "Breast Expansion - LTX",
+    "base_model": "LTXV 2.3",
+    "description": "Introducing the LTX 2.3 version of my other Breast Expansion LoRA . This model was trained on clothed video clips only and it works well in both Image-to-Video and Text-to-Video scenarios. Use a strength of 1.0 in either case. Important: As always with my...",
+    "triggers": [
+      "brstgrw"
+    ],
+    "weight": ""
+  },
+  "ltx-2-19b-ic-lora-detailer_ltx2-19b.safetensors": {
+    "title": "LTX2 - IC LORA DETAILER",
+    "base_model": "LTXV",
+    "description": "✨ LTX-2 Detail Enhancement LoRA ltx-2-19b-ic-lora-detailer This LoRA is designed to enhance fine visual details and local clarity in LTX-2 generated videos, improving textures, edges, and small visual elements without altering the overall composition or...",
+    "triggers": [],
+    "weight": ""
+  },
+  "penile-praxis-general-nsfw-ltx-2-t2v-i2v_ltx23-nsfw.safetensors": {
+    "title": "Penile Praxis (General NSFW) (LTX-2) (T2V + I2V)",
+    "base_model": "LTXV 2.3",
+    "description": "Penial Praxis v4.0 Trained on both Text to Video (T2V) and Image to Video (I2V) for LTX2.3 All showcase videos were generated with Wan2GP (If your having issues using this or any LoRA with your current workflow I'd recommend trying Wan2GP ). New Features...",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx-2-19b-lora-camera-control-dolly-left_ltx2-19b.safetensors": {
+    "title": "ltx 2 19b lora camera control dolly left LTX2 19B",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltxv-13b-0.9.7-distilled-lora128_ltx-video-13b.safetensors": {
+    "title": "ltxv 13b 0.9.7 distilled lora128 LTX VIDEO 13B",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx-2.3_sulphur_cameltoe_ltx23-nsfw.safetensors": {
+    "title": "LTX 2.3 Sulphur Cameltoe LTX23 NSFW",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "dr34ml4y_lt3x_v3_ltx23-nsfw.safetensors": {
+    "title": "DR34ML4Y - All-In-One NSFW (H3/WAN/LTX2)",
+    "base_model": "LTXV 2.3",
+    "description": "D R 34 M L 4Y by D R 3 4 M S C 4 P E This LoRA, incredibly , manages to handle ALL of our specialty LoRA concepts - Double/Single Blowjobs, Missionary, Reverse (and regular) Cowgirl, Doggy, wrapped in one model! It obeys very well and is largely extremely...",
+    "triggers": [
+      "m15510n4ry",
+      "bl0wj0b",
+      "d0ubl3_bj",
+      "d0gg1e",
+      "c0wg1rl",
+      "r3v3rs3_c0wg1rl"
+    ],
+    "weight": ""
+  },
+  "ltx2.3-transition_ltx23.safetensors": {
+    "title": "valiantcat LTX-2.3 Transition LORA",
+    "base_model": "LTXV 2.3",
+    "description": "This LoRA is trained on top of Lightricks/LTX-2.3 and is built with a custom training paradigm tailored for high-consistency video generation. It was originally optimized for first-frame / last-frame guided transition videos , but the same training...",
+    "triggers": [
+      "zhuanchang"
+    ],
+    "weight": ""
+  },
+  "ltx2.3_better_physics_physltx_ltx23-nsfw.safetensors": {
+    "title": "LTX 2.3 - I2V Better Physics PhysLTX",
+    "base_model": "LTXV 2.3",
+    "description": "You can make money with my models. Sell what you generate, use it in paid work, run it on paid services, merge it, sell the merge all of it, no permission needed. Credit is appreciated but never required. New releases might have a short early access window...",
+    "triggers": [],
+    "weight": ""
+  },
+  "ltx2.5-cq-enhancer-lora-for-videos-rank128_ltx25-video.safetensors": {
+    "title": "ltx2.5 CQ enhancer lora for videos rank128 LTX25 VIDEO",
+    "base_model": "ltx2",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "5fingering-ltx-mfng-step00004500_ltx.safetensors": {
+    "title": "LTX-2 Fingering Lora",
+    "base_model": "LTXV 2.3",
+    "description": "Please read the relevant version info on the right side. I think some experimentation is still needed with the generation workflow especially on version 2.0 If you get good results please share your settings. This model was trained 4000 steps with the...",
+    "triggers": [],
+    "weight": ""
+  },
+  "sexgod_nudity_ltx23_v2_0_ltx23-nsfw.safetensors": {
+    "title": "SexGod LTX 2.3 Female Nudity",
+    "base_model": "LTXV 2.3",
+    "description": "Version 2.0 - LTX 2.3/I2V/T2V Version 2.0, LTX 2.3 ready, I2V and T2V I run about 417 frames when I generate videos, the training set assumes video lengths of about 10-15 seconds to fit the motions trained. If you make a good video with the lora all I ask...",
+    "triggers": [
+      "LTXNUDES"
+    ],
+    "weight": ""
+  },
+  "ltx-2.3-22b-distilled-lora-1.1_fro90_ceil72_condsafe_ltx23.safetensors": {
+    "title": "LTX 2.3 DMD/Distilled LoRA",
+    "base_model": "LTXV 2.3",
+    "description": "These are the best optional files and versions of the 384 LTX2.3 1.1 distilled Lora and JoyAI Echo DMD deltas that I've made. Uploading them so people can use them on Civit comfy cloud. DMD (v1) - Echo Delta extraction that is reshaped to match the 384...",
+    "triggers": [],
+    "weight": ""
+  },
+  "epic_cumshots-minimaxh3-alpha-cumsh0t_minimax-h3.safetensors": {
+    "title": "Epic Cumshots",
+    "base_model": "MiniMax H3",
+    "description": "H3: Please understand that this is a highly experimental early Lora with a lot of issues, but since it took me almost the whole day to train, I decided to upload it anyways. You know - for science... This lora was trained as I2V but seems to work in the...",
+    "triggers": [],
+    "weight": ""
+  },
+  "mysticxxx_mmh3-v4_minimax-h3.safetensors": {
+    "title": "[MMH3] Mystic XXX",
+    "base_model": "MiniMax H3",
+    "description": "V5 - REF2VA This version was refined from the FL2VA using only MLP from 10-49 to reduce interference with other loras and references, it has the same audio as FL2VA and was retrained to gain reference capabilities that FL2VA don't have, for this a dataset...",
+    "triggers": [],
+    "weight": ""
+  },
+  "mmh3-fpov-000160.safetensors": {
+    "title": "MiniMax H3 · Female POV (FPOV)",
+    "base_model": "MiniMax H3",
+    "description": "Cámara en primera persona (POV) desde el punto de vista femenino para videos en MiniMax H3.",
+    "triggers": [
+      "fpov",
+      "first-person perspective pov video"
+    ],
+    "weight": "0.7 – 1.0"
+  },
+  "minimax-h3-fl2va-acc-8step.safetensors": {
+    "title": "MiniMax H3 FL2VA Acc 8Step",
+    "base_model": "minimax_h3",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "h3-realism-people-t2v-i2v-r2v.safetensors": {
+    "title": "h3 realism people t2v i2v r2v",
+    "base_model": "minimax_h3",
+    "description": "",
+    "triggers": [],
+    "weight": ""
+  },
+  "krea2_realism_lora_krea2.safetensors": {
+    "title": "Krea 2 Realism LoRA",
+    "base_model": "Krea 2",
+    "description": "Mejora el realismo fotográfico general y reduce el aspecto sintético en Krea 2.",
+    "triggers": [],
+    "weight": "0.5 – 0.8"
+  },
+  "krea2_identity_edit_v1_2_krea2-edit.safetensors": {
+    "title": "Krea 2 Identity Edit v1.2",
+    "base_model": "Krea 2 Edit",
+    "description": "Conserva la identidad facial exacta de una imagen de referencia en ediciones Image2Image.",
+    "triggers": [],
+    "weight": "1.0 (automático en Image2Image)"
+  },
+  "krea2_nsfw_v3_krea2.safetensors": {
+    "title": "Krea 2 NSFW V4",
+    "base_model": "Krea 2",
+    "description": "V4.3_EXP released... This is based on realism and currently is under testing... More images will be uploaded later... V5 will come soon for more underrepresented concepts.. Strength: 0.8 -> 1 -> 1.2 -> 2 It's my first trained LORA based on KREA 2 V4.1...",
+    "triggers": [],
+    "weight": ""
+  },
+  "cum_on_mouth_v2.2_krea2t_krea2-turbo.safetensors": {
+    "title": "Cum and mouth",
+    "base_model": "Krea 2",
+    "description": "***** This LoRA is shared without warranties and with the condition that it is used in a lawful and responsible way. I do not support or take responsibility for illegal, harmful, or harassing uses. By downloading or using it, you accept that you are solely...",
+    "triggers": [
+      "cum_on_mouth"
+    ],
+    "weight": ""
+  },
+  "krea2filterbypass3_krea2.safetensors": {
+    "title": "Krea2FilterBypass",
+    "base_model": "Krea 2",
+    "description": "Since people can't read. Strength can be used at 1.0 all the way up to 40000.0 If you use poorly quantized model then expect black image as a result if you raise strength too much. I thought that CivitAI was gonna include the strength you set when...",
+    "triggers": [],
+    "weight": ""
+  },
+  "deep%20%20titty%20fuck%20%20-krea2_krea2.safetensors": {
+    "title": "Pov-Titty-fuck-krea2",
+    "base_model": "Krea 2",
+    "description": "This LoRA is specialized for high-quality Point-of-View (POV) titty fucking / paizuri scenes. It focuses on realistic breast physics, cleavage penetration, and immersive first-person angles. It reliably generates detailed close-up POV shots of breasts...",
+    "triggers": [],
+    "weight": ""
+  },
+  "krea2_nsfw_v0.2_krea2.safetensors": {
+    "title": "Nude & Realistic skin",
+    "base_model": "Krea 2",
+    "description": "V0.2: New automatic captioning pipeline, increased training, more images, fixing pubic hair issue. This is a test making Krea 2 lora, feedback are apreciated. Note: The \"Conditioning Krea2 Rebalance\" node may reduce quality with this lora.",
+    "triggers": [],
+    "weight": ""
+  },
+  "inline-skin-lora-krea-2-raw.safetensors": {
+    "title": "Krea 2 Realistic Skin Texture",
+    "base_model": "Krea 2 RAW",
+    "description": "Agrega textura realista de piel (poros visibles, vello fino, imperfecciones naturales). En Gonza Lomo Turbo úsalo suave para evitar ruido.",
+    "triggers": [
+      "inline-skin-lora",
+      "detailed skin texture"
+    ],
+    "weight": "0.45 – 0.60 (Turbo) · 0.7 – 1.0 (RAW)"
+  },
+  "krea2_turbo_distill_r256_krea2-turbo.safetensors": {
+    "title": "Krea-2 Turbo 8-Step Distillation LoRA (SVD Extract)",
+    "base_model": "Krea 2",
+    "description": "Krea-2 Turbo 8-Step Distillation LoRA (SVD Extract) Makes Krea-2 Raw behave like Krea-2 Turbo (8-step, CFG-free) without downloading the 24 GB Turbo checkpoint. This is an experimental extraction, not an official Krea release. How to use Load the...",
+    "triggers": [],
+    "weight": ""
+  },
+  "realisticsnapshotkrea2v2.safetensors": {
+    "title": "Realistic Snapshot (LoKr 1.56 GB)",
+    "base_model": "Krea 2",
+    "description": "Estética espontánea de foto real tomada con celular/cámara sin retoque. Al ser un LoKr grande, en Gonza Lomo conviene peso bajo.",
+    "triggers": [],
+    "weight": "0.30 – 0.45 (Turbo) · 0.6 – 0.8 (RAW)"
+  },
+  "krea2_turbo_lora_rank_64_bf16_krea2-turbo.safetensors": {
+    "title": "Krea 2 Raw Turbo Extracted Lora",
+    "base_model": "Krea 2",
+    "description": "Turbo lora extraction for use with Krea 2 Raw https://huggingface.co/Comfy-Org/Krea-2/blob/main/loras/krea2_turbo_lora_rank_64_bf16.safetensors Krea 2 is licensed under the Krea 2 Community License Agreement. For more information, visit...",
+    "triggers": [],
+    "weight": ""
+  },
+  "asian_v2_kroma.safetensors": {
+    "title": "NiceGirls UltraReal (Kroma Asian Edition)",
+    "base_model": "Krea 2",
+    "description": "Fotorrealismo editorial para retratos con rasgos asiáticos y textura natural de rostro.",
+    "triggers": [],
+    "weight": "0.5 – 0.8"
+  },
+  "krea2_identity_edit_v1_2.safetensors": {
+    "title": "Krea 2 Identity Edit v1.2",
+    "base_model": "Krea 2 Edit",
+    "description": "Conserva la identidad facial exacta de una imagen de referencia en ediciones Image2Image.",
+    "triggers": [],
+    "weight": "1.0 (automático en Image2Image)"
+  },
+  "krea2-realism-v2_krea2.safetensors": {
+    "title": "Krea 2 Realism V2 (LoKr)",
+    "base_model": "Krea 2",
+    "description": "Potenciador general de realismo fotográfico, luz natural y detalle fino para Krea 2.",
+    "triggers": [],
+    "weight": "0.4 – 0.7"
+  }
+}

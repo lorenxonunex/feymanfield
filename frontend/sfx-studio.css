@@ -1,0 +1,193 @@
+.sfx-studio-view {
+  padding: 20px 24px 40px;
+  max-width: 1480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.sfx-st-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sfx-st-header h2 {
+  margin: 4px 0 6px;
+  font-size: 1.7rem;
+}
+
+.sfx-st-pill {
+  background: rgba(216, 255, 87, 0.12);
+  border: 1px solid rgba(216, 255, 87, 0.35);
+  color: #d8ff57;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.sfx-st-grid {
+  display: grid;
+  grid-template-columns: minmax(360px, 1fr) minmax(360px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+@media (max-width: 1020px) {
+  .sfx-st-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sfx-st-card {
+  background: rgba(22, 26, 34, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.sfx-st-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #f3f6fb;
+}
+
+.sfx-st-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sfx-st-chip {
+  background: rgba(255, 255, 255, 0.06);
+  color: #dce4f2;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 0.77rem;
+  cursor: pointer;
+}
+
+.sfx-st-chip:hover {
+  border-color: #d8ff57;
+  color: #d8ff57;
+}
+
+.sfx-st-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 0.82rem;
+  color: #b4bfd1;
+}
+
+.sfx-st-field input,
+.sfx-st-field select,
+.sfx-st-field textarea {
+  width: 100%;
+  background: #10141c;
+  color: #f2f5fa;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-size: 0.86rem;
+  font-family: inherit;
+}
+
+.sfx-st-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.sfx-st-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.sfx-st-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #eef3fb;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  padding: 8px 13px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sfx-st-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sfx-st-btn-primary {
+  background: #d8ff57;
+  color: #0e1217;
+  border-color: #d8ff57;
+}
+
+.sfx-st-btn-success {
+  background: #1fe38c;
+  color: #081812;
+  border-color: #1fe38c;
+}
+
+.sfx-st-lib-list,
+.sfx-st-layers {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 310px;
+  overflow-y: auto;
+}
+
+.sfx-st-row {
+  background: #10141c;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 11px;
+  padding: 9px 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.sfx-st-row-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+}
+
+.sfx-st-tag {
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: rgba(56, 189, 248, 0.16);
+  color: #7dd3fc;
+}
+
+.sfx-st-tag.ambient {
+  background: rgba(31, 227, 140, 0.16);
+  color: #1fe38c;
+}
+
+.sfx-st-hidden {
+  display: none !important;
+}

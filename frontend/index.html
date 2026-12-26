@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="es">
+<head>
+<script src="/assets/control-fix.js?v=20261212-online-model1"></script>
+<script src="/assets/reliability-fix.js?v=20261125-1"></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FeymanField</title><link rel="stylesheet" href="/assets/styles.css?v=20261213-flowhd2"><link rel="stylesheet" href="/assets/settings.css?v=20261225-1"><link rel="stylesheet" href="/assets/short-audio-player.css?v=20261110-1"><link rel="stylesheet" href="/assets/models-categories.css?v=20261106-2"><link rel="stylesheet" href="/assets/profiles.css?v=20261109-4"><link rel="stylesheet" href="/assets/ideas-dibuja.css?v=20261105-4"><link rel="stylesheet" href="/assets/video-storyboard.css?v=20261107-4"><link rel="stylesheet" href="/assets/audio-studio.css?v=20261110-mobile-workflow-layer1"><link rel="stylesheet" href="/assets/audio-clone.css?v=20261107-5"><link rel="stylesheet" href="/assets/audio-design.css?v=20261107-3"><link rel="stylesheet" href="/assets/audio-vault.css?v=20261107-3"><link rel="stylesheet" href="/assets/audio-music.css?v=20261112-1"><link rel="stylesheet" href="/assets/audio-sound-effects.css?v=20261112-1"><link rel="stylesheet" href="/assets/audio-mixer.css?v=20261112-1"><link rel="stylesheet" href="/assets/audio-revoice.css?v=20261112-1"><link rel="stylesheet" href="/assets/credits.css?v=20261107-3"><link rel="stylesheet" href="/assets/feyman-react.css?v=20261221-fr13">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><img class="brand-mark" src="/assets/feymanfield-neon-cinematic-branding.png" alt=""><b>FEYMANFIELD</b><small>I gotta stop somewhere — I’ll leave you something to imagine.</small></div>
+    <nav>
+      <button class="nav active" data-view="create">✦ Crear</button>
+      <button class="nav" data-view="feyman-react" id="feyman-react-nav">⚡ FeymanField React</button>
+      <button class="nav" data-view="canvas">◇ Lienzo</button>
+      <button class="nav" data-view="ideas-dibuja-ia" id="ideas-dibuja-nav">✎ Tus Ideas Dibuja con IA</button>
+      <button class="nav" data-view="kdp-books" id="kdp-books-nav">📖 Libros KDP</button>
+      <button class="nav" data-view="ai-courses" id="ai-courses-nav">🎓 Cursos IA</button>
+      <button class="nav" data-view="novel-studio" id="novel-studio-nav">🖋️ Novelas</button>
+      <button class="nav" data-view="influencer-studio" id="influencer-studio-nav">✨ Influencer Studio</button>
+      <button class="nav" data-view="faymanlive">◉ FaymanLive</button>
+      <button class="nav" data-view="podcast-studio" id="podcast-studio-nav">🎙️ Podcast Studio</button>
+      <button class="nav" data-view="docu-studio" id="docu-studio-nav">🎞️ Documentales</button>
+      <button class="nav" data-view="sfx-studio" id="sfx-studio-nav">🔊 SFX Studio</button>
+      <button class="nav" data-view="prompt-master" id="prompt-master-nav">🎬 Prompt Master</button>
+      <button class="nav" data-view="vision-prompt" id="vision-prompt-nav">🔍 Imagen → Prompt</button>
+      <button class="nav" data-view="models">◈ Modelos</button>
+      <button class="nav" data-view="history">◷ Historial</button>
+      <button class="nav" data-view="api">⌘ API / MCP</button>
+      <small class="sidebar-section-label">FLUJOS DE YOUTUBE</small>
+      <button class="nav video-menu-toggle" id="video-menu-toggle" type="button" aria-expanded="false" aria-controls="video-workflows-submenu"><span>▶ Videos</span><span class="video-menu-chevron">⌄</span></button>
+      <div class="video-submenu" id="video-workflows-submenu" hidden>
+        <button class="nav workflow-nav" data-view="short-youtube" data-workflow="shorts">▶ Shorts4YouTube</button>
+        <button class="nav workflow-nav" data-view="photo-videos" data-workflow="photo-videos">▣ Videos con fotografías</button>
+        <button class="nav workflow-nav" data-view="video-storyboard" data-workflow="video-storyboard">▤ Video StoryBoard</button>
+        <button class="nav workflow-nav" data-view="long-youtube" data-workflow="long">▶ LongVideos4YouTube</button>
+        <button class="nav workflow-nav" data-view="multi-shorts" data-workflow="multi-shorts">▶ MultiShorts4YouTube</button>
+        <button class="nav workflow-nav" data-view="long-youtube" data-workflow="multi-long">▶ MultiLongV4YouTube</button>
+      </div>
+      <small class="sidebar-section-label">FLUJOS DE AUDIO</small>
+      <button class="nav audio-menu-toggle" id="audio-studio-toggle" type="button" aria-expanded="false" aria-controls="audio-studio-submenu"><span>♫ AudioStudio</span><span class="audio-menu-chevron">⌄</span></button>
+      <div class="audio-submenu" id="audio-studio-submenu" hidden>
+        <button type="button" class="audio-subnav" data-audio-module="AudioVault">AudioVault</button>
+        <button type="button" class="audio-subnav" data-audio-module="ClonarVoz">ClonarVoz</button>
+        <button type="button" class="audio-subnav" data-audio-module="DisenarVoz">DisenarVoz</button>
+        <button type="button" class="audio-subnav" data-audio-module="DoblajeVideos">Revoice</button>
+        <button type="button" class="audio-subnav" data-audio-module="DoblajeLotes">DoblajeLotes</button>
+        <button type="button" class="audio-subnav" data-audio-module="TranscribirAudio">TranscribirAudio</button>
+        <button type="button" class="audio-subnav" data-audio-module="Historias">Historias</button>
+        <button type="button" class="audio-subnav" data-audio-module="AudioLibro">AudioLibro</button>
+        <button type="button" class="audio-subnav" data-audio-module="Podcast">Podcast</button>
+      </div>
+    </nav>
+    <button type="button" class="side-settings-btn" id="settings-open" title="Configurar servicios, rutas, perfiles y credenciales"><span aria-hidden="true">⚙</span><span>Ajustes</span></button>
+    <button type="button" class="side-settings-btn" id="agent-settings-open" title="Configurar el agente IA"><span aria-hidden="true">✦</span><span>Ajustes IA / Agente</span></button>
+    <div class="side-status"><i></i><span>ONLINE</span></div>
+  </aside>
+  <main class="main">
+    <script src="/assets/control-fix.js?v=20261212-online-model1"></script>
+    <header><div><p class="eyebrow">MOTOR CREATIVO FEYMANFIELD</p><h1 id="title">Crea algo imposible.</h1></div><div class="actions"><button class="credit-wallet" id="credits-open" type="button" aria-label="Ver saldo de Fotons"><img src="/assets/neon-fotons-creative-credits-emblem.png" alt=""><span><small>SALDO</small><b id="credits-balance">2,000</b></span><em>Fotons</em></button><button id="health">Estado</button><span class="account-chip"><b id="account-name">Sesión activa</b><small id="account-gpu">GPU exclusiva</small></span><button id="account-logout" type="button">Cerrar sesión</button></div></header>
+    <section id="view-create" class="view active">
+      <div class="hero-grid">
+        <div class="panel composer">
+          <div class="panel-top"><div class="composer-tools"><div class="mode-picker" id="mode-picker"><div class="mode-tabs" id="mode-tabs" role="tablist" aria-label="Tipo de creación"><button type="button" class="mode-tab" data-mode-category="video" role="tab" aria-selected="false"><span aria-hidden="true">▣</span>Video</button><button type="button" class="mode-tab selected" data-mode-category="image" role="tab" aria-selected="true"><span aria-hidden="true">▧</span>Image</button><button type="button" class="mode-tab" data-mode-category="audio" role="tab" aria-selected="false"><span aria-hidden="true">♫</span>Audio</button></div><div class="mode-current-label" id="mode-current-label">Texto a imagen</div><div class="mode-menu" id="mode-menu"><div class="mode-category-list" data-category-list="video"><div class="mode-menu-heading">VIDEO</div><button data-mode="MiniMaxH3DWD">MiniMax H3 DWD <small>(0% Video VAE · SolH3 9.7× + RTX VSR)</small></button><button data-mode="FlowHD">Flow HD <small>(Escenario + Persona → 1080p RTX → Keyframe → H3 720p)</small></button><button data-mode="Image2Video">Imagen a video</button><button data-mode="LTX25MSR">LTX-2.5 MSR <small>(referencias múltiples)</small></button><button data-mode="Video2Extend">Extender video <small>(prolongar)</small></button><button data-mode="Text2Video">Texto a video</button><button data-mode="Audio+Imagen2Video">Audio + imagen a video</button><button data-mode="Frames">Frames <small>Texto, primer / último frame, audio o video de control</small></button><button data-mode="References">References <small>Genera con personas, escenas, movimiento o voces</small></button><button data-mode="Avatar">Avatar <small>Anima desde una imagen de referencia y voz</small></button><button data-mode="Blend">Blend <small>Combina dos anclas visuales</small></button><button data-mode="Titles">Titles <small>Crea títulos de video y envíalos a la galería</small></button><div class="mode-menu-heading">TRANSFORM</div><button data-mode="Animate">Animate <small>Anima una imagen siguiendo el movimiento de un video de control</small></button><button data-mode="Retake">Retake <small>Regenera una sección seleccionada</small></button><button data-mode="PromptEdit">Prompt Edit <small>Edita el clip con instrucciones naturales</small></button><button data-mode="Outpaint">Outpaint <small>Expande o reencuadra el lienzo</small></button><button data-mode="Repaint">Repaint <small>Reemplaza objetos o regiones</small></button><button data-mode="Recast">Recast <small>Reemplaza personas o personajes</small></button><div class="mode-menu-heading">FINISH</div><button data-mode="Upscale">Upscale <small>Mejora resolución y detalle</small></button><button data-mode="FilmGrain">Film Grain <small>Añade grano cinematográfico</small></button></div><div class="mode-category-list hidden" data-category-list="image"><div class="mode-menu-heading">CREATE</div><button data-mode="Text2Image">Generate <small>Create from text or edit supplied images</small></button><button data-mode="Image2Image">Image to Image <small>Edit a supplied image</small></button><div class="mode-menu-heading">TRANSFORM</div><button type="button" data-image-workflow="Inpaint">Inpaint <small>Regenerate only a masked area</small></button><button type="button" data-image-workflow="InpaintCapas">✦ Inpaint Capas <small>Segmentación semántica por objetos</small></button><button type="button" data-image-workflow="Outpaint">Outpaint <small>Expand beyond the original canvas</small></button><div class="mode-menu-heading">FINISH</div><button type="button" data-image-workflow="Upscale">Upscale <small>Enhance resolution and detail</small></button></div><div class="mode-category-list hidden" data-category-list="audio"><div class="mode-menu-heading">CREATE</div><button type="button" data-audio-module="DisenarVoz">Speech <small>Generate speech and cloned voices</small></button><button type="button" data-audio-workflow="Music">Music <small>Create songs and instrumental music</small></button><button type="button" data-audio-workflow="Sound Effects">Sound Effects <small>Generate synchronized sound effects</small></button><div class="mode-menu-heading">PROCESS</div><button type="button" data-audio-workflow="Mixer">Mixer <small>Combine and balance audio tracks</small></button><button type="button" data-audio-module="DoblajeVideos">Revoice <small>Replace voices in an existing video</small></button><div class="mode-menu-heading">AUDIOSTUDIO</div><button data-audio-module="AudioVault">AudioVault <small>Biblioteca de audio</small></button><button data-audio-module="ClonarVoz">Clonar voz <small>Crea una voz desde una referencia</small></button><button data-audio-module="DisenarVoz">Diseñar voz</button><button data-audio-module="DoblajeVideos">Doblaje de videos</button><button data-audio-module="DoblajeLotes">Doblaje por lotes</button><button data-audio-module="TranscribirAudio">Transcribir audio</button><button data-audio-module="Historias">Historias</button><button data-audio-module="AudioLibro">Audiolibro</button><button data-audio-module="Podcast">Podcast</button></div></div></div><div class="profile-picker" id="profile-picker"><span id="profile-current" hidden></span><div class="profile-menu" id="profile-menu"><button data-profile="standard" class="selected"><strong>Estándar</strong><small>H3 Singularity · 20 pasos</small></button><button data-profile="h3_fused_4step" class="hidden"><strong>Rápido H3 Fused · 4 pasos</strong><small>Punto de control acelerado · SDPA</small></button></div></div></div></div>
+          <div class="reference-control hidden" id="references-control"><div class="reference-label"><span>IMÁGENES DE ORIGEN / REFERENCIA <small>(OPCIONAL)</small></span><span id="reference-count">0 / 10</span></div><label class="reference-drop" id="reference-drop"><input id="reference-input" type="file" accept="image/*" multiple><span class="reference-plus">＋</span><b>Añadir imágenes de origen</b><small>Arrastra o selecciona varias imágenes</small></label><div class="reference-previews" id="reference-previews"></div></div>
+          <section class="image-inpaint-panel hidden" id="image-inpaint-panel" aria-labelledby="image-inpaint-title">
+            <header class="image-inpaint-head"><div><p class="eyebrow">TRANSFORMAR IMAGEN</p><h2 id="image-inpaint-title">Inpaint · regenerar una zona</h2><p>Sube una imagen y pinta sobre las partes que quieres reemplazar.</p></div><button type="button" id="image-inpaint-close">Cerrar</button></header>
+            <div class="image-inpaint-workspace">
+              <div class="image-inpaint-canvas-column">
+                <label class="reference-drop image-inpaint-upload" id="image-inpaint-upload-label"><input id="image-inpaint-source" type="file" accept="image/png,image/jpeg,image/webp,image/bmp,image/tiff"><b>Seleccionar imagen de origen</b><small id="image-inpaint-source-name">PNG, JPEG o WebP · máximo según el servicio de subida</small></label>
+                <div class="image-inpaint-canvas-wrap" id="image-inpaint-canvas-wrap"><canvas id="image-inpaint-preview" aria-label="Vista de imagen con máscara roja"></canvas><canvas id="image-inpaint-mask" hidden></canvas></div>
+                <div class="image-inpaint-tools"><label>Pincel <b id="image-inpaint-brush-label">36 px</b><input id="image-inpaint-brush" type="range" min="8" max="180" value="36"></label><button type="button" id="image-inpaint-clear" disabled>Limpiar máscara</button><span id="image-inpaint-mask-status">Carga una imagen para empezar.</span></div>
+              </div>
+              <div class="image-inpaint-options"><label>Prompt<textarea id="image-inpaint-prompt" rows="5" maxlength="4000" placeholder="Describe qué debe aparecer en la zona pintada."></textarea></label><label>Modelo<select id="image-inpaint-model" disabled><option>Cargando modelos compatibles…</option></select></label><p class="muted">Solo se muestran modelos instalados que declaran soporte de inpainting. El resto de la imagen se conserva como guía.</p><button type="button" class="primary" id="image-inpaint-generate" disabled>Generar inpainting <span>↗</span></button><p id="image-inpaint-status" role="status">Esperando una imagen y una máscara.</p><div class="image-inpaint-result" id="image-inpaint-result" aria-live="polite"></div></div>
+            </div>
+          </section>
+          <section class="image-inpaint-panel hidden" id="image-inpaint-capas-panel" aria-labelledby="image-inpaint-capas-title">
+            <header class="image-inpaint-head"><div><p class="eyebrow">TRANSFORMAR IMAGEN · IA</p><h2 id="image-inpaint-capas-title">Inpaint Capas · Segmentación Semántica</h2><p>Detecta objetos automáticamente y edita por capas sin alterar el resto de la imagen.</p></div><button type="button" id="image-inpaint-capas-close">Cerrar</button></header>
+            <div id="image-inpaint-capas-mount"></div>
+          </section>
+          <section class="image-inpaint-panel hidden" id="image-outpaint-panel" aria-labelledby="image-outpaint-title">
+            <header class="image-inpaint-head"><div><p class="eyebrow">TRANSFORMAR IMAGEN</p><h2 id="image-outpaint-title">Outpaint · ampliar el lienzo</h2><p>Sube una imagen, elige los lados que quieres expandir y describe cómo continuar la escena.</p></div><button type="button" id="image-outpaint-close">Cerrar</button></header>
+            <div class="image-inpaint-workspace"><div class="image-inpaint-canvas-column"><label class="reference-drop image-inpaint-upload"><input id="image-outpaint-source" type="file" accept="image/png,image/jpeg,image/webp,image/bmp,image/tiff"><b>Seleccionar imagen de origen</b><small id="image-outpaint-source-name">PNG, JPEG o WebP · máximo según el servicio de subida</small></label><div class="image-outpaint-preview-wrap" id="image-outpaint-preview-wrap"><img id="image-outpaint-preview" alt="Vista previa del lienzo extendido"><span id="image-outpaint-preview-empty">Carga una imagen para ver el área de expansión.</span></div></div><div class="image-inpaint-options"><label>Prompt<textarea id="image-outpaint-prompt" rows="4" maxlength="4000" placeholder="Describe cómo continuar la imagen en el espacio nuevo."></textarea></label><label>Modelo<select id="image-outpaint-model" disabled><option>Cargando modelos compatibles…</option></select></label><div class="image-outpaint-sides"><label>Arriba <b id="image-outpaint-top-label">0 %</b><input id="image-outpaint-top" type="range" min="0" max="50" value="0"></label><label>Abajo <b id="image-outpaint-bottom-label">0 %</b><input id="image-outpaint-bottom" type="range" min="0" max="50" value="0"></label><label>Izquierda <b id="image-outpaint-left-label">10 %</b><input id="image-outpaint-left" type="range" min="0" max="50" value="10"></label><label>Derecha <b id="image-outpaint-right-label">10 %</b><input id="image-outpaint-right" type="range" min="0" max="50" value="10"></label></div><p class="muted">Porcentajes respecto a cada lado del original; máximo 50 % por lado.</p><button type="button" class="primary" id="image-outpaint-generate" disabled>Ampliar imagen <span>↗</span></button><p id="image-outpaint-status" role="status">Esperando una imagen.</p><div class="image-inpaint-result" id="image-outpaint-result" aria-live="polite"></div></div></div>
+          </section>
+          <section class="image-inpaint-panel hidden" id="image-upscale-panel" aria-labelledby="image-upscale-title">
+            <header class="image-inpaint-head"><div><p class="eyebrow">FINALIZAR IMAGEN</p><h2 id="image-upscale-title">Upscale · aumentar resolución</h2><p>Escala la imagen original con NVIDIA RTX Super Resolution en GPU o Lanczos.</p></div><button type="button" id="image-upscale-close">Cerrar</button></header>
+            <div class="image-inpaint-workspace"><div class="image-inpaint-canvas-column"><label class="reference-drop image-inpaint-upload"><input id="image-upscale-source" type="file" accept="image/png,image/jpeg,image/webp,image/bmp,image/tiff"><b>Seleccionar imagen</b><small id="image-upscale-source-name">PNG, JPEG o WebP · máximo según el servicio de subida</small></label><img class="image-upscale-preview" id="image-upscale-preview" alt="Imagen original para escalar"></div><div class="image-inpaint-options"><label>Método<select id="image-upscale-method"><option value="rtx_vsr_2">NVIDIA RTX Super Resolution · 2× (IA)</option><option value="rtx_vsr_1.5">NVIDIA RTX Super Resolution · 1.5× (IA)</option><option value="rtx_vsr_3">NVIDIA RTX Super Resolution · 3× (IA)</option><option value="lanczos2">Lanczos · 2× (sin IA)</option><option value="lanczos1.5">Lanczos · 1.5× (sin IA)</option><option value="lanczos3">Lanczos · 3× (sin IA)</option></select></label><p class="muted" id="image-upscale-method-note">Procesamiento local en GPU con NVIDIA RTX Super Resolution (ULTRA). Conserva transparencia PNG cuando existe.</p><button type="button" class="primary" id="image-upscale-generate" disabled>Escalar imagen <span>↗</span></button><p id="image-upscale-status" role="status">Carga una imagen para empezar.</p><div class="image-inpaint-result" id="image-upscale-result" aria-live="polite"></div></div></div>
+          </section>
+          <section class="image-inpaint-panel hidden" id="scail-video-panel" aria-labelledby="scail-video-title">
+            <header class="image-inpaint-head"><div><p class="eyebrow">TRANSFORMAR VIDEO</p><h2 id="scail-video-title">Video SCAIL</h2><p>Sube un clip corto y los archivos de referencia requeridos para transformar personas u objetos.</p></div></header>
+            <div class="image-inpaint-workspace"><div class="image-inpaint-canvas-column"><label class="reference-drop image-inpaint-upload"><input id="scail-video-source" type="file" accept="video/mp4,video/quicktime,video/webm"><b>Seleccionar video</b><small id="scail-video-source-name">MP4, MOV o WebM · máximo 10 segundos</small></label><video id="scail-video-preview" controls playsinline class="image-upscale-preview hidden"></video><label class="reference-drop image-inpaint-upload" id="scail-image-label"><input id="scail-video-image" type="file" accept="image/png,image/jpeg,image/webp"><b id="scail-image-label-text">Seleccionar imagen</b><small id="scail-video-image-name">Imagen de reemplazo / referencia</small></label><img id="scail-image-preview" class="image-upscale-preview hidden" alt="Imagen de referencia para SCAIL"></div><div class="image-inpaint-options"><label id="scail-target-wrap">Persona u objeto que quieres reemplazar<input id="scail-target" type="text" maxlength="200" placeholder="por ejemplo: la mujer con vestido rojo"></label><label id="scail-prompt-wrap">Instrucción<textarea id="scail-prompt" rows="4" maxlength="2000" placeholder="Describe cómo debe verse el reemplazo en el video."></textarea></label><label id="scail-preserve-wrap"><input id="scail-preserve" type="checkbox" checked> Preservar a las demás personas</label><button type="button" class="primary" id="scail-submit" disabled>Procesar video <span>↗</span></button><p id="scail-status" role="status">Carga el video y sus referencias para empezar.</p><div class="image-inpaint-result" id="scail-result" aria-live="polite"></div></div></div>
+          </section>
+          <section class="image-inpaint-panel hidden" id="video-upscale-panel" aria-labelledby="video-upscale-title">
+            <header class="image-inpaint-head"><div><p class="eyebrow">FINALIZAR VIDEO · NVIDIA RTX</p><h2 id="video-upscale-title">RTX Super Resolution</h2><p>Escala el archivo de video final en tu GPU y conserva audio y duración.</p></div></header>
+            <div class="image-inpaint-workspace"><div class="image-inpaint-canvas-column"><label class="reference-drop image-inpaint-upload"><input id="video-upscale-source" type="file" accept="video/mp4,video/quicktime,video/webm"><b>Seleccionar video</b><small id="video-upscale-source-name">MP4, MOV o WebM · hasta 30 segundos</small></label><video id="video-upscale-preview" controls playsinline class="image-upscale-preview hidden"></video></div><div class="image-inpaint-options"><label>Método<select id="video-upscale-method"><option value="rtx_vsr_2">NVIDIA RTX Super Resolution · 2×</option></select></label><p class="muted">Procesamiento local con NVIDIA Video Effects SDK. La clave NGC se usa para instalar el SDK; no se necesita para procesar videos una vez instalado.</p><button type="button" class="primary" id="video-upscale-submit" disabled>Escalar video ↗</button><p id="video-upscale-status" role="status">Carga un clip para empezar.</p><div class="image-inpaint-result" id="video-upscale-result" aria-live="polite"></div></div></div>
+          </section>
+          <section class="title-mode-control hidden" id="title-mode-control" aria-label="Título del video"><div class="reference-label"><span>TÍTULO DEL VIDEO</span><small>Se integra al MP4 final</small></div><div class="title-mode-fields"><label>Texto del título<input id="title-text" type="text" maxlength="80" placeholder="Escribe el título que aparecerá en el video"></label><label>Posición<select id="title-position"><option value="top">Arriba</option><option value="center">Centro</option><option value="bottom" selected>Abajo</option></select></label></div></section>
+          <section class="flow-hd-panel hidden" id="flow-hd-panel" aria-label="Flow HD: Escenario y Persona"></section>
+          <section class="flow-hd-panel hidden" id="h3-dwd-panel" aria-label="MiniMax H3 DWD · 0% Video VAE + RTX Super Resolution"></section>
+          <section class="h3-reference-control hidden" id="h3-reference-control">
+            <div class="reference-label"><span>REFERENCIAS H3 OMNI <small>(ORDENADAS)</small></span><small id="h3-reference-count">0 / 12</small></div>
+            <p class="h3-reference-help" id="h3-reference-help">Solo para H3 Omni / Singularity References. Añade hasta 9 imágenes, 3 videos y 3 audios. Inserta las etiquetas en el prompt para indicar cómo usar cada archivo.</p>
+            <div class="h3-reference-inputs" id="h3-reference-inputs">
+              <label class="reference-drop"><input id="h3-image-input" type="file" accept="image/*" multiple><span class="reference-plus">＋</span><b>Añadir imágenes</b><small>Hasta 9 · identidad, objetos o escenas</small></label>
+              <label class="reference-drop"><input id="h3-video-input" type="file" accept="video/*" multiple><span class="reference-plus">＋</span><b>Añadir videos</b><small>Hasta 3 · movimiento o escena</small></label>
+              <label class="reference-drop"><input id="h3-audio-input" type="file" accept="audio/*" multiple><span class="reference-plus">＋</span><b>Añadir audios</b><small>Hasta 3 · voz o sonido</small></label>
+            </div>
+            <div class="h3-reference-list" id="h3-reference-list"></div>
+            <small class="h3-reference-note" id="h3-reference-capability-note"></small>
+          </section>
+          <div class="extend-control hidden" id="extend-control"><div class="reference-label"><span>ELEMENTOS PARA EXTENDER EL VIDEO</span><small>Flujo nativo de Feyman Engine</small></div><div class="extend-grid"><label class="extend-drop"><input id="extend-video-input" type="file" accept="video/*"><b>▣ Video que quieres extender</b><small id="extend-video-name">Selecciona un video</small></label><label class="extend-drop"><input id="extend-start-input" type="file" accept="image/*"><b>＋ Fotograma inicial / final</b><small id="extend-start-name">Fotograma opcional</small></label><label class="extend-drop"><input id="extend-audio-input" type="file" accept="audio/*"><b>♫ Banda sonora</b><small id="extend-audio-name">Audio opcional</small></label><label class="extend-drop"><input id="extend-control-input" type="file" accept="video/*"><b>▣ Video de referencia</b><small id="extend-control-name">Referencia opcional</small></label></div><video id="extend-video-preview" class="extend-video-preview hidden" controls muted playsinline></video></div>
+          <div class="retake-control hidden" id="retake-control"><div class="reference-label"><span>RETAKE · REGENERA UN RANGO</span><small>Feyman Engine LTX · conserva el resto del video</small></div><p class="retake-help">Carga un clip y delimita en segundos la sección que quieres regenerar. El resto del video se conserva.</p><label class="extend-drop retake-upload"><input id="retake-video-input" type="file" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,video/x-msvideo"><b>▣ Video de origen</b><small id="retake-video-name">Selecciona un video (máximo 30 s)</small></label><video id="retake-video-preview" class="extend-video-preview hidden" controls muted playsinline></video><div class="retake-settings"><label>Inicio (s)<input id="retake-start" type="number" min="0" step="0.1" value="1"></label><label>Fin (s)<input id="retake-end" type="number" min="0.1" step="0.1" value="3"></label><label class="retake-strength-label">Fuerza de regeneración <span id="retake-strength-value">0.85</span><input id="retake-strength" type="range" min="0.1" max="1" step="0.05" value="0.85"></label></div></div> <div class="retake-control hidden" id="prompt-edit-control"><div class="reference-label"><span>PROMPT EDIT · EDICIÓN POR INSTRUCCIÓN</span><small>Feyman Engine LTX-2.3 Edit Anything</small></div><p class="retake-help">Carga un clip y describe el cambio en lenguaje natural. La edición se aplica al intervalo seleccionado.</p><label class="extend-drop retake-upload"><input id="prompt-edit-video-input" type="file" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,video/x-msvideo"><b>▣ Video de origen</b><small id="prompt-edit-video-name">Selecciona un video (máximo 30 s)</small></label><video id="prompt-edit-video-preview" class="extend-video-preview hidden" controls muted playsinline></video><div class="retake-settings"><label>Inicio (s)<input id="prompt-edit-start" type="number" min="0" step="0.1" value="0"></label><label>Fin (s)<input id="prompt-edit-end" type="number" min="0.1" step="0.1" value="3"></label><label class="retake-strength-label">Fuerza de LoRA <span id="prompt-edit-strength-value">1.00</span><input id="prompt-edit-strength" type="range" min="0.1" max="1.5" step="0.05" value="1"></label></div></div> <div class="retake-control hidden" id="video-outpaint-control"><div class="reference-label"><span>OUTPAINT · AMPLÍA EL LIENZO DEL VIDEO</span><small>Feyman Engine LTX-2.3 · conserva el audio</small></div><p class="retake-help">Sube un clip de hasta 30 segundos, elige cuánto lienzo añadir a cada lado y describe cómo debe continuar la escena.</p><label class="extend-drop retake-upload"><input id="video-outpaint-input" type="file" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,video/x-msvideo"><b>▣ Video de origen</b><small id="video-outpaint-name">Selecciona un video (máximo 30 s)</small></label><video id="video-outpaint-preview" class="extend-video-preview hidden" controls muted playsinline></video><div class="retake-settings"><label>Arriba (px)<input id="video-outpaint-top" type="number" min="0" max="512" step="32" value="0"></label><label>Abajo (px)<input id="video-outpaint-bottom" type="number" min="0" max="512" step="32" value="0"></label><label>Izquierda (px)<input id="video-outpaint-left" type="number" min="0" max="512" step="32" value="96"></label><label>Derecha (px)<input id="video-outpaint-right" type="number" min="0" max="512" step="32" value="96"></label></div></div><div class="retake-control hidden" id="film-grain-control"><div class="reference-label"><span>FILM GRAIN · ACABADO CINEMATOGRÁFICO</span><small>Procesamiento local de video · sin modelo generativo</small></div><p class="retake-help">Carga un clip de hasta 30 segundos. El original se conserva y se crea una copia con grano.</p><label class="extend-drop retake-upload"><input id="film-grain-input" type="file" accept="video/mp4,video/quicktime,video/webm,video/x-matroska,video/x-msvideo"><b>▣ Video de origen</b><small id="film-grain-name">Selecciona un video (máximo 30 s)</small></label><video id="film-grain-preview" class="extend-video-preview hidden" controls muted playsinline></video><div class="retake-settings"><label class="retake-strength-label">Intensidad <span id="film-grain-intensity-value">0.035</span><input id="film-grain-intensity" type="range" min="0.005" max="0.15" step="0.005" value="0.035"></label><label class="retake-strength-label">Saturación <span id="film-grain-saturation-value">0.50</span><input id="film-grain-saturation" type="range" min="0" max="1" step="0.05" value="0.50"></label></div></div><div class="a2v-inline-control hidden" id="a2v-inline-control"><div class="reference-label"><span>IMAGEN + AUDIO PARA LIP SYNC</span><small>Pipeline LTX / H3 de Feyman Engine</small></div><div class="a2v-inline-grid"><div class="a2v-inline-drop" id="a2v-inline-image-drop" role="button" tabindex="0" style="position:relative;cursor:pointer"><input id="a2v-inline-image" type="file" accept="image/*" style="display:none"><b>▧ Imagen inicial</b><small id="a2v-inline-image-name">Haz clic para elegir una imagen</small><img id="a2v-inline-image-preview" class="hidden" alt="Vista previa de imagen"></div><div class="a2v-inline-drop" id="a2v-inline-audio-drop" role="button" tabindex="0" style="position:relative;cursor:pointer"><input id="a2v-inline-audio" type="file" accept="audio/*" style="display:none"><b>♫ Audio guía</b><small id="a2v-inline-audio-name">Haz clic para elegir un audio</small><audio id="a2v-inline-audio-preview" class="hidden" controls style="position:relative;z-index:3"></audio><em id="a2v-inline-status"></em></div></div></div>
+          <div class="frames-control hidden" id="frames-control"><div class="reference-label"><span>FRAMES · CONDICIONAMIENTO MULTIMODAL</span><small>Feyman Engine LTX-2.5 / modelos compatibles</small></div><p class="frames-help">Usa uno o varios controles: fotograma inicial/final, audio guía o video de control con audio. Las entradas deben caber en la duración seleccionada.</p><div class="frames-grid"><label class="extend-drop"><input id="frames-start-input" type="file" accept="image/*"><b>▧ Fotograma inicial</b><small id="frames-start-name">Opcional</small><img id="frames-start-preview" class="frames-preview hidden" alt="Vista previa del primer fotograma"></label><label class="extend-drop"><input id="frames-end-input" type="file" accept="image/*"><b>▧ Fotograma final</b><small id="frames-end-name">Opcional</small><img id="frames-end-preview" class="frames-preview hidden" alt="Vista previa del último fotograma"></label><label class="extend-drop"><input id="frames-audio-input" type="file" accept="audio/*"><b>♫ Audio guía</b><small id="frames-audio-name">Opcional</small><audio id="frames-audio-preview" class="frames-preview hidden" controls></audio></label><label class="extend-drop"><input id="frames-video-input" type="file" accept="video/*"><b>▣ Video de control</b><small id="frames-video-name">Opcional · requiere pista de audio</small><video id="frames-video-preview" class="frames-preview hidden" controls muted playsinline></video></label></div></div>
+          <textarea id="prompt" placeholder="Describe una escena, una campaña o una idea visual..."></textarea>
+          <section class="image-prompt-enhance hidden" id="image-prompt-enhance-control" aria-label="Mejora de prompt Flux"><button type="button" class="secondary" id="image-prompt-enhance">Mejorar prompt con Flux ↗</button><small id="image-prompt-enhance-status">Flux Prompt se ejecuta localmente en CPU.</small></section>
+          <div class="controls generation-controls" id="generation-controls">
+            <div class="control-toolbar">
+              <div class="control-select-wrap"><button type="button" class="control-chip resolution-chip control-select-trigger" id="resolution-toggle" aria-expanded="false"><span>▣</span><b id="resolution-display">720p</b><small>⌄</small></button><select id="resolution" class="control-native-select" aria-hidden="true" tabindex="-1"><option value="480p">480p</option><option value="580p">580p</option><option value="720p" selected>720p</option><option value="1080p">1080p</option><option value="2K">2K</option><option value="4K">4K</option></select><div class="control-select-menu hidden" id="resolution-menu"><button type="button" data-control-select="resolution" data-value="480p">480p</button><button type="button" data-control-select="resolution" data-value="580p">580p</button><button type="button" data-control-select="resolution" data-value="720p" class="selected">720p</button><button type="button" data-control-select="resolution" data-value="1080p">1080p</button><button type="button" data-control-select="resolution" data-value="2K">2K</button><button type="button" data-control-select="resolution" data-value="4K">4K</button></div></div>
+              <div class="control-select-wrap"><button type="button" class="control-chip ratio-chip control-select-trigger" id="ratio-toggle" aria-expanded="false"><span>▭</span><b id="ratio-display">16:9</b><small>⌄</small></button><select id="ratio" class="control-native-select" aria-hidden="true" tabindex="-1"><option selected>16:9</option><option>9:16</option><option>1:1</option><option>4:5</option></select><div class="control-select-menu hidden" id="ratio-menu"><button type="button" data-control-select="ratio" data-value="16:9" class="selected">16:9</button><button type="button" data-control-select="ratio" data-value="9:16">9:16</button><button type="button" data-control-select="ratio" data-value="1:1">1:1</button><button type="button" data-control-select="ratio" data-value="4:5">4:5</button></div></div>
+              <div class="control-select-wrap" style="position:relative;"><div class="control-chip steps-chip" id="steps-toggle" title="Pasos de inferencia (Steps)" style="position:relative;cursor:pointer;"><span>⚡</span><b id="steps-display">Pasos: Auto</b><small>⌄</small><select id="steps" aria-label="Pasos de inferencia" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;"><option value="" selected>Auto (modelo)</option><option value="4">4 pasos · Turbo</option><option value="6">6 pasos</option><option value="8">8 pasos · Rápido</option><option value="10">10 pasos</option><option value="12">12 pasos · Balance</option><option value="16">16 pasos</option><option value="20">20 pasos · Alta</option><option value="25">25 pasos</option><option value="30">30 pasos · Máx</option></select></div></div>
+              <div id="duration-control" class="duration-control">
+                <button type="button" class="duration-chip" id="duration-toggle" aria-expanded="false"><span class="duration-clock">◷</span><span class="duration-auto" id="duration-auto-label">Auto</span><b id="duration-display">5.0s</b></button>
+                <input id="duration" type="hidden" value="5">
+                <div class="duration-popover hidden" id="duration-popover">
+                  <div class="duration-popover-head"><span>DURATION</span><button type="button" id="duration-auto" class="duration-auto-button selected">Auto</button><b id="duration-popover-value">5.0s</b></div>
+                  <div class="duration-tabs" role="tablist"><button type="button" data-duration-tab="time" class="selected">Time</button><button type="button" data-duration-tab="window">Window</button></div>
+                  <section class="duration-pane" id="duration-time-pane">
+                    <div class="duration-range-wrap"><input id="duration-range" type="range" min="1" max="300" step="0.1" value="5"><div class="duration-range-labels"><span>1s</span><span>5m 0s</span></div></div>
+                    <div class="duration-presets"><button type="button" data-duration="5">5s</button><button type="button" data-duration="10">10s</button><button type="button" data-duration="15">15s</button><button type="button" data-duration="30">30s</button><button type="button" id="duration-custom">Custom</button></div>
+                    <div class="duration-custom-row"><label><input id="duration-number" type="number" min="1" max="300" step="0.1" value="5.0"> s</label><small>Duración objetivo del video.</small></div>
+                  </section>
+                  <section class="duration-pane hidden" id="duration-window-pane">
+                    <div class="duration-window-head"><span>WINDOW SIZE</span><span id="window-size-display">Auto</span></div>
+                    <div class="duration-range-wrap"><input id="window-range" type="range" min="10.4" max="120" step="0.1" value="10.4" disabled><div class="duration-range-labels"><span>10.4s</span><span>2m 0s</span></div></div>
+                    <label class="window-auto-toggle"><input id="window-auto" type="checkbox" checked><span>Automático · sigue la duración del video</span></label>
+                    <small class="window-help">Al personalizarla, se convierte a frames para la ventana de procesamiento de Feyman Engine.</small>
+                  </section>
+                </div>
+              </div>
+              <button type="button" id="advanced-settings-toggle" class="control-icon-button" aria-expanded="false" title="Ajustes avanzados">☷</button>
+              <button type="button" class="agent-mode-pill" id="agent-mode-toggle" title="Cambiar a modo Agente Creativo (estilo Hermes)">
+                <span aria-hidden="true">🤖</span><b>Crea con Agente</b>
+              </button>
+              <select id="gpu-select" class="hidden" aria-hidden="true" tabindex="-1">
+                <option value="auto" selected>auto</option>
+              </select>
+            </div>
+            <div class="advanced-settings-panel hidden" id="advanced-settings-panel" role="dialog" aria-label="Ajustes avanzados">
+              <div class="advanced-settings-head"><strong>Advanced settings</strong><button type="button" id="advanced-settings-close" aria-label="Cerrar">×</button></div>
+              <section class="advanced-section open"><button type="button" class="advanced-section-toggle">LoRAs &amp; presets <span>⌄</span></button><div class="advanced-section-body">
+                <div class="lora-preset-row"><select id="lora-preset-select"><option value="">Preset local</option></select><input id="lora-preset-name" type="text" maxlength="40" placeholder="Nombre del preset"><button id="lora-preset-save" type="button">Guardar</button><button id="lora-preset-delete" type="button" title="Eliminar preset">×</button></div>
+                <div id="advanced-lora-list" class="advanced-lora-list"><small>Selecciona un modelo de Feyman Engine para cargar sus LoRAs.</small></div>
+              </div></section>
+              <section class="advanced-section"><button type="button" class="advanced-section-toggle">Performance <span>⌄</span></button><div class="advanced-section-body hidden"><div class="advanced-info-row"><span>Pasos de inferencia</span><b id="advanced-steps-info">Predeterminado del modelo</b></div><label class="advanced-field-label" for="advanced-steps-select">Ajustar pasos manualmente (Steps)</label><select id="advanced-steps-select" class="advanced-upscale-select"><option value="" selected>Auto (predeterminado del modelo)</option><option value="4">4 pasos · Turbo</option><option value="6">6 pasos</option><option value="8">8 pasos · Rápido</option><option value="10">10 pasos</option><option value="12">12 pasos · Balance</option><option value="16">16 pasos</option><option value="20">20 pasos · Alta</option><option value="25">25 pasos</option><option value="30">30 pasos · Máxima</option></select><small id="advanced-performance-note">Puedes elegir pasos fijos aquí o desde el botón ⚡ Pasos de la barra inferior.</small><button type="button" id="advanced-window-open" class="advanced-link-button">Editar tamaño de ventana de video ↗</button></div></section>
+              <section class="advanced-section"><button type="button" class="advanced-section-toggle">Finishing <span>⌄</span></button><div class="advanced-section-body hidden"><label class="advanced-field-label">Decodificador VAE de video</label><div class="advanced-choice-list" id="advanced-vae-choices"><label><input type="radio" name="advanced-vae" value="fast" checked><span><b>Fast Conv</b><small>Decodificación rápida (recomendado)</small></span></label><label><input type="radio" name="advanced-vae" value="nad"><span><b>NAD Diffusion</b><small>Mejor limpieza visual · muy lento (15-30 min en 720p)</small></span></label></div><small class="advanced-performance-note">Solo afecta modelos LTX-2.5.</small><label class="advanced-field-label" for="rtx-upscaling">Escalado con NVIDIA RTX Super Resolution</label><select id="rtx-upscaling" class="advanced-upscale-select"><option value="">Desactivado</option><option value="1.5">RTX VSR · 1.5×</option><option value="2">RTX VSR · 2×</option><option value="3">RTX VSR · 3×</option></select><small class="advanced-performance-note">Usa el motor NVIDIA VFX instalado con ComfyUI después de crear la imagen o el video. En imágenes conserva transparencia PNG cuando existe; en video conserva audio y duración.</small></div></section>
+              <section class="advanced-section" id="h3-identity-section"><button type="button" class="advanced-section-toggle">Identidad y consistencia facial (H3) <span>⌄</span></button><div class="advanced-section-body hidden" id="h3-identity-body"><small class="advanced-performance-note">Cargando herramientas de identidad MiniMax H3…</small></div></section>
+              <section class="advanced-section"><button type="button" class="advanced-section-toggle">Generation <span>⌄</span></button><div class="advanced-section-body hidden"><label class="advanced-seed-row"><span>Seed</span><input id="advanced-seed" type="number" min="0" max="2147483647" placeholder="Random"></label><label class="advanced-random-row"><input id="advanced-seed-random" type="checkbox" checked><span>Generar una seed aleatoria</span></label></div></section>
+            </div>
+            <div class="control-bottom-row">
+              <div class="model-and-precision-col">
+                <div class="model-select-wrap"><button type="button" class="model-chip" id="model-toggle" aria-expanded="false" title="Modelo"><span>▤</span><b id="model-display">Selecciona un modelo</b></button><select id="model" class="control-native-select" aria-hidden="true" tabindex="-1"></select><div id="model-menu" class="control-select-menu model-dropdown hidden"></div></div>
+                <div class="precision-control-wrap">
+                  <label class="precision-select-pill" title="Precisión / Cuantización del modelo">
+                    <span class="precision-icon" aria-hidden="true">⚙</span>
+                    <select id="precision-select" aria-label="Precisión del modelo">
+                      <option value="auto">Precisión: Auto (INT8)</option>
+                      <option value="int8">INT8 · 12 GB+ VRAM (RTX 30xx)</option>
+                      <option value="fp8">FP8 · 24 GB+ VRAM (RTX 40/50)</option>
+                      <option value="bf16">BF16 · 24–32 GB+ VRAM (Máx. calidad)</option>
+                      <option value="fp16">FP16 · 24 GB+ VRAM</option>
+                    </select>
+                  </label>
+                  <small class="precision-vram-hint" id="precision-vram-hint">Usar FP8 / BF16 solo si tienes 24 GB+ VRAM (ej. RTX 4090 / 5090).</small>
+                </div>
+              </div>
+              <div class="system-monitor" id="system-monitor"><div class="monitor-head"><span>SISTEMA</span><button id="monitor-refresh" title="Actualizar">⌄</button></div><div class="resource-row"><span>GPU</span><div class="mini-bar"><i id="monitor-gpu-bar"></i></div><b id="monitor-gpu">0%</b></div><div class="resource-row"><span>VRAM</span><div class="mini-bar"><i id="monitor-vram-bar"></i></div><b id="monitor-vram">0 / 0 GB</b></div><div class="resource-row"><span>CPU</span><div class="mini-bar orange"><i id="monitor-cpu-bar"></i></div><b id="monitor-cpu">0%</b></div><div class="resource-row"><span>RAM</span><div class="mini-bar green"><i id="monitor-ram-bar"></i></div><b id="monitor-ram">0 / 0 GB</b></div><div class="monitor-model"><i></i><span id="monitor-model">Selecciona un modelo</span><button id="monitor-power" title="Motor Feyman Engine">⏻</button></div></div>
+            </div>
+          </div>
+          <div class="generate-actions-row"><button class="primary" id="generate">Generar <span>↗</span></button><button type="button" class="cancel-job-btn" id="cancel-generation" title="Cancelar y eliminar el trabajo activo">✕ Cancelar</button></div>
+          <p class="tiny">FeymanField usa los pipelines y la carpeta de modelos compartida de Feyman Engine.</p>
+          <section id="agent-chat-panel" class="agent-chat-panel hidden" aria-label="Agente Creativo Feyman">
+            <header class="agent-chat-header">
+              <div class="agent-chat-title">
+                <span>🤖</span>
+                <span>Agente Creativo Feyman</span>
+                <span class="agent-chat-badge">Solo medios · Sin acceso al sistema</span>
+              </div>
+              <div class="agent-chat-actions">
+                <button type="button" id="agent-chat-reset" class="agent-chat-btn-ghost">🧹 Nuevo chat</button>
+                <button type="button" id="agent-mode-exit" class="agent-chat-btn-ghost">← Modo manual</button>
+              </div>
+            </header>
+            <div id="agent-chat-messages" class="agent-chat-messages">
+              <div id="agent-empty-state" class="agent-empty-state">
+                <strong>Dime qué quieres crear y yo elijo modelo, prompt y parámetros.</strong>
+                <span>Puedo generar imágenes, animarlas en video (H3 / LTX), crear voces con OmniVoice o consultar tus resultados recientes.</span>
+                <div class="agent-suggestions">
+                  <button type="button" class="agent-suggestion-chip" data-prompt="Crea una imagen cinematográfica en 16:9 de un laboratorio futurista con luz de neón y vidrio húmedo">✨ Imagen cinematográfica 16:9</button>
+                  <button type="button" class="agent-suggestion-chip" data-prompt="Lista mis últimas creaciones y anima la más reciente en video de 5 segundos con MiniMax H3">🎬 Animar última imagen con H3</button>
+                  <button type="button" class="agent-suggestion-chip" data-prompt="¿Qué modelos de imagen y video tengo disponibles ahora?">📋 Ver modelos disponibles</button>
+                </div>
+              </div>
+            </div>
+            <div class="agent-chat-input-wrap">
+              <div class="agent-attach-row">
+                <label class="agent-attach-btn">
+                  <input type="file" id="agent-attach-input" accept="image/png,image/jpeg,image/webp">
+                  <span>📎 Adjuntar imagen (I2I / I2V)</span>
+                </label>
+                <span id="agent-attach-chip" class="agent-attach-chip hidden">
+                  <span id="agent-attach-name"></span>
+                  <button type="button" id="agent-attach-clear" aria-label="Quitar imagen">×</button>
+                </span>
+              </div>
+              <div class="agent-input-row">
+                <textarea id="agent-chat-input" placeholder="Ej: Haz una imagen fotorrealista de una astronauta en Marte al atardecer en 9:16 con krea2_turbo..."></textarea>
+                <button type="button" id="agent-chat-send" class="agent-send-btn">Enviar ↗</button>
+              </div>
+            </div>
+          </section>
+        </div>
+          <div class="panel showcase"><div class="creation-stage" id="creation-stage"><div class="stage-empty"><span class="stage-icon">✦</span><strong>Tu espacio de creación</strong><p>Al generar, aquí verás el flujo, el progreso y el resultado.</p></div><div class="stage-running hidden" id="stage-running"><div class="stage-heading"><span class="live-dot"></span><span id="stage-mode">TEXTO A IMAGEN</span><span class="stage-percent" id="stage-percent">0%</span></div><div class="stage-bar"><i id="stage-bar-fill"></i></div><div class="stage-copy"><strong id="stage-phase">Preparando el flujo…</strong><span id="stage-message">Esperando a Feyman Engine</span><div id="generation-timer" class="generation-timer hidden" aria-live="polite"><strong id="timer-current" class="timer-current">Preparando generación · 00:00</strong><strong id="timer-total" class="timer-total">Tiempo total del video · 00:00</strong><div class="timer-telemetry-row"><div id="timer-history" class="timer-history"></div><div id="memory-gauges" class="memory-gauges" aria-label="Memoria usada durante la generación con Feyman Core y Feyman VRAM"><div class="memory-gauge" data-memory="ram"><div class="memory-gauge-head"><b>RAM</b><span class="memory-gauge-engine">Feyman Core</span></div><svg viewBox="0 0 120 78" role="img" aria-label="Uso de RAM"><path class="memory-dial-track" d="M14 62 A46 46 0 0 1 106 62"/><path class="memory-dial-fill" d="M14 62 A46 46 0 0 1 106 62"/><line class="memory-dial-needle" x1="60" y1="62" x2="60" y2="23"/><circle class="memory-dial-hub" cx="60" cy="62" r="3"/><text class="memory-gauge-pct" x="60" y="55">—</text></svg><small>Esperando datos</small></div><div class="memory-gauge" data-memory="vram"><div class="memory-gauge-head"><b>VRAM</b><span class="memory-gauge-engine">Feyman VRAM</span></div><svg viewBox="0 0 120 78" role="img" aria-label="Uso de VRAM"><path class="memory-dial-track" d="M14 62 A46 46 0 0 1 106 62"/><path class="memory-dial-fill" d="M14 62 A46 46 0 0 1 106 62"/><line class="memory-dial-needle" x1="60" y1="62" x2="60" y2="23"/><circle class="memory-dial-hub" cx="60" cy="62" r="3"/><text class="memory-gauge-pct" x="60" y="55">—</text></svg><small>Esperando datos</small></div></div></div></div></div><div class="stage-preview" id="stage-preview"><div class="preview-grid"></div><span id="preview-label">Procesando resultado</span></div></div></div><div class="showcase-footer"><span id="stage-footer">Explora tus posibilidades</span><span class="muted">I gotta stop somewhere — I’ll leave you something to imagine.</span></div></div>
+      </div>
+    </section>
+    <section id="view-short-youtube" class="view"><div class="section-head"><div><p class="eyebrow">SHORTS4YOUTUBE</p><h2>Desarrolla la idea del Short.</h2><p class="muted">De una chispa inicial a una idea lista para producir.</p></div><div class="short-header-actions"><span class="workflow-badge">FASE 01 · IDEA</span><button type="button" class="short-reset-button" id="short-reset" title="Limpiar el flujo actual y empezar otro Short">↻ Reiniciar</button></div></div><div class="youtube-plan-grid"><div class="panel youtube-card"><div class="youtube-card-head"><span class="youtube-step">01</span><div><label class="youtube-label" for="short-idea">Tu idea</label><p>Cuéntame el concepto en tus propias palabras.</p></div></div><textarea id="short-idea" class="youtube-textarea" placeholder="Ejemplo: explicar por qué el cielo cambia de color al atardecer..."></textarea><div class="youtube-actions"><label>Duración objetivo<select id="short-duration"><option value="60">1:00 · Breve</option><option value="75">1:15 · Ágil</option><option value="90" selected>1:30 · Estándar</option><option value="105">1:45 · Profundo</option><option value="115">1:55 · Completo</option></select></label><button class="primary" id="short-develop">Desarrollar idea <span>↗</span></button></div></div><div class="panel youtube-card youtube-result-card"><div class="youtube-card-head"><span class="youtube-step result">02</span><div><label class="youtube-label" for="short-developed">Idea desarrollada</label><p>Edita el resultado antes de pasar a producción.</p></div></div><textarea id="short-developed" class="youtube-textarea" placeholder="Aquí aparecerá la idea desarrollada..." disabled></textarea><div class="short-script-metrics hidden" id="short-script-metrics" aria-live="polite"></div><label class="youtube-label short-visual-context-label" for="short-visual-context">Contexto histórico o visual (opcional)</label><textarea id="short-visual-context" class="youtube-textarea short-visual-context" placeholder="Ejemplo: Historia de México; distinguir época prehispánica, virreinato, Independencia y Revolución; evitar objetos modernos en escenas históricas."></textarea><div class="youtube-actions short-approval hidden" id="short-approval"><span class="muted">¿Te gusta esta idea?</span><div class="short-approval-buttons"><button type="button" class="secondary" id="short-adjust-duration">Ajustar guion a 1:30 ↻</button><button class="primary" id="short-approve">Aprobar guion y generar narración <span>↗</span></button></div></div><div class="youtube-status" id="short-status">Esperando una idea.</div></div></div><div class="panel youtube-prompts-panel hidden" id="short-voice-panel"><div class="youtube-card-head"><span class="youtube-step result">03</span><div><label class="youtube-label">Voz del narrador</label><p>Genera la narración; mediremos su duración real para calcular escenas e intervalos de clips.</p></div></div><div class="voice-actions"><label class="voice-upload"><input id="short-voice-input" type="file" accept="audio/*,.mp3,.wav,.flac,.ogg,.m4a"><span id="short-voice-label">Seleccionar referencia de voz</span></label><button class="primary" id="short-generate-voice" disabled>Crear voz con OmniVoice <span>↗</span></button></div><audio id="short-voice-preview" class="hidden short-audio-source" preload="metadata"></audio><div class="short-audio-player hidden" id="short-audio-player"><button class="short-audio-play" type="button" aria-label="Reproducir narración"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><span class="short-audio-time short-audio-elapsed">0:00</span><div class="short-audio-rail" role="slider" aria-label="Posición de la narración" tabindex="0"><i class="short-audio-fill"></i></div><span class="short-audio-time short-audio-duration">0:00</span><button class="short-audio-volume-button" type="button" aria-label="Silenciar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4zm12-2a6 6 0 0 1 0 8m2-11a10 10 0 0 1 0 14"/></svg></button><input class="short-audio-volume" type="range" min="0" max="1" step="0.01" value="0.75" aria-label="Volumen de la narración"></div><div class="youtube-status" id="short-voice-status">Recomendado: 5–30 segundos, una sola persona, sin música ni ruido.</div></div><div class="panel youtube-prompts-panel hidden" id="short-prompts-panel"><div class="youtube-card-head"><span class="youtube-step result">04</span><div><label class="youtube-label">Instrucciones e imágenes por clip</label><p id="short-prompts-summary">Las instrucciones aparecerán después de medir la narración completa.</p></div><button class="primary images-batch-button" id="short-generate-images" disabled>Generar imágenes <span>↗</span></button></div><div class="youtube-prompts-list" id="short-prompts-list"></div></div></section><section id="view-long-youtube" class="view"><div class="section-head"><div><p class="eyebrow">LONGVIDEOS4YOUTUBE</p><h2>Desarrolla tu video largo.</h2><p class="muted">Guion, voz, imágenes y clips H3 o LTX 2.5 unidos en un video horizontal 16:9.</p></div><div class="short-header-actions"><span class="workflow-badge">FASE 01 · IDEA</span><button type="button" class="short-reset-button" id="long-reset" title="Limpiar el flujo actual y empezar otro video largo">↻ Reiniciar</button></div></div><div class="youtube-plan-grid"><div class="panel youtube-card"><div class="youtube-card-head"><span class="youtube-step">01</span><div><label class="youtube-label" for="long-idea">Tu idea</label><p>Cuéntame el concepto en tus propias palabras.</p></div></div><textarea id="long-idea" class="youtube-textarea" placeholder="Ejemplo: explicar por qué el cielo cambia de color al atardecer..."></textarea><div class="youtube-actions"><label>Duración del video largo<select id="long-duration"><option value="225" selected>3:45 · 23 clips</option><option value="300">5:00 · 30 clips</option><option value="420">7:00 · 42 clips</option><option value="540">9:00 · 54 clips</option><option value="660">11:00 · 66 clips</option></select><small id="long-cost-note">Estimado: 139 Fotons · 23 imágenes + 23 clips de video + voz</small></label><button class="primary" id="long-develop">Desarrollar guion <span>↗</span></button></div></div><div class="panel youtube-card youtube-result-card"><div class="youtube-card-head"><span class="youtube-step result">02</span><div><label class="youtube-label" for="long-developed">Idea desarrollada</label><p>Edita el resultado antes de pasar a producción.</p></div></div><textarea id="long-developed" class="youtube-textarea" placeholder="Aquí aparecerá la idea desarrollada..." disabled></textarea><label class="youtube-label short-visual-context-label" for="long-visual-context">Contexto histórico o visual (opcional)</label><textarea id="long-visual-context" class="youtube-textarea short-visual-context" placeholder="Ejemplo: Historia de México; distinguir época prehispánica, virreinato, Independencia y Revolución; evitar objetos modernos en escenas históricas."></textarea><div class="youtube-actions short-approval hidden" id="long-approval"><span class="muted">¿Te gusta esta idea?</span><button class="primary" id="long-approve">Aprobar guion y generar voz <span>↗</span></button></div><div class="youtube-status" id="long-status">Esperando una idea.</div></div></div><div class="panel youtube-prompts-panel hidden" id="long-voice-panel"><div class="youtube-card-head"><span class="youtube-step result">03</span><div><label class="youtube-label">Voz del narrador</label><p>Genera primero la narración a velocidad natural; después mediremos el audio y calcularemos los clips.</p></div></div><div class="voice-actions"><label class="voice-upload"><input id="long-voice-input" type="file" accept="audio/*,.mp3,.wav,.flac,.ogg,.m4a"><span id="long-voice-label">Seleccionar referencia de voz</span></label><button class="primary" id="long-generate-voice" disabled>Crear voz con OmniVoice <span>↗</span></button></div><audio id="long-voice-preview" class="hidden" controls preload="metadata"></audio><div class="youtube-status" id="long-voice-status">Referencia de voz autorizada · MP3/WAV/FLAC · usa una muestra limpia, sin música ni ruido.</div><div class="youtube-actions hidden" id="long-prompt-action"><span class="muted" id="long-measured-scenes">Midiendo audio…</span><button type="button" class="primary" id="long-generate-prompts" disabled>Generar prompts de imagen y video ↗</button></div></div><div class="panel youtube-prompts-panel hidden" id="long-prompts-panel"><div class="youtube-card-head"><span class="youtube-step result">04</span><div><label class="youtube-label">Instrucciones e imágenes · 23 a 90 escenas</label><p id="long-prompts-summary">Los clips se ajustarán a la duración medida de la narración; cada toma dura hasta 10 s.</p></div><button class="primary images-batch-button" id="long-generate-images" disabled>Generar imágenes <span>↗</span></button></div><div class="youtube-prompts-list" id="long-prompts-list"></div></div></section><section id="view-multi-shorts" class="view"><div class="section-head"><div><p class="eyebrow">MULTISHORTS4YOUTUBE</p><h2>Produce varios Shorts automáticamente.</h2><p class="muted">Escribe los temas y FeymanField desarrolla, narra, ilustra y anima cada Short en orden. Revisa los clips y acepta cada ensamblado final.</p></div><span class="workflow-badge">PRODUCCIÓN AUTOMÁTICA · ENSAMBLAJE CON APROBACIÓN</span></div><div class="panel youtube-card multi-shorts-setup"><div class="youtube-card-head"><span class="youtube-step">01</span><div><label class="youtube-label">Configura la cola</label><p>Elige cuántos Shorts crear y escribe el tema de cada uno.</p></div></div><div class="multi-shorts-controls"><label>Número de Shorts<select id="multi-shorts-count"></select></label><label>Duración por Short<select id="multi-shorts-duration"><option value="60">1:00 · Breve</option><option value="75">1:15 · Ágil</option><option value="90" selected>1:30 · Estándar</option><option value="105">1:45 · Profundo</option><option value="115">1:55 · Completo</option></select></label></div><section class="multi-shorts-render-settings" aria-label="Configuración de video"><div class="multi-shorts-render-heading"><div><span>CONFIGURACIÓN DE VIDEO</span><small>Modelo, LoRA y calidad para todos los Shorts de esta cola.</small></div></div><div class="multi-shorts-render-grid"><label class="multi-shorts-setting-field">Modelo de video<select id="multi-shorts-video-model"><option value="h3_dwd">⚡ MiniMax H3 DWD · 4 pasos (0% VAE · 9.7×)</option><option value="h3" selected>MiniMax H3 Fused · 4 pasos</option><option value="ltx25">LTX 2.5 Distilled</option></select></label><label class="multi-shorts-setting-field">LoRA compatible con el modelo<select id="multi-shorts-lora"><option value="">Sin LoRA</option></select></label><label class="multi-shorts-setting-field">Intensidad de LoRA<input id="multi-shorts-lora-strength" type="number" min="0" max="2" step="0.05" value="1"></label><label class="multi-shorts-setting-field">Resolución del video<select id="multi-shorts-resolution"><option value="480p" selected>Estándar · 480 × 864 · más rápida</option><option value="720p">Alta · 1280 × 720 · más VRAM</option></select></label><label class="multi-shorts-setting-field">RTX Super Resolution por segmento<select id="multi-shorts-rtx"><option value="">Desactivado</option><option value="1.5">NVIDIA RTX Super Resolution · 1.5×</option><option value="2">NVIDIA RTX Super Resolution · 2×</option><option value="3">NVIDIA RTX Super Resolution · 3×</option></select></label></div></section><div class="multi-shorts-lora-upload"><label>Añadir LoRA compatible · safetensors<input id="multi-shorts-lora-file" type="file" accept=".safetensors,.sft"></label><button id="multi-shorts-lora-save" type="button" class="secondary">Guardar LoRA local</button><small id="multi-shorts-lora-status">El catálogo muestra solo LoRAs compatibles con el modelo elegido.</small></div><div class="voice-actions multi-shorts-voice-reference"><label class="voice-upload"><input id="multi-shorts-voice-input" type="file" accept="audio/*,.mp3,.wav,.flac,.ogg,.m4a"><span id="multi-shorts-voice-label">Seleccionar muestra de voz para clonar</span></label><span class="muted">OmniVoice clonará esta muestra para todos los Shorts, dentro de FeymanField.</span></div><div id="multi-shorts-topics" class="multi-shorts-topics"></div><p id="multi-shorts-cost" class="muted">Estimado aproximado; el total de escenas se calcula midiendo cada voz.</p><button id="multi-shorts-start" type="button" class="primary">Generar toda la cola automáticamente ↗</button><div id="multi-shorts-status" class="youtube-status" aria-live="polite">La cola está lista para configurar.</div></div><div id="multi-shorts-queue-panel" class="panel multi-shorts-queue hidden"><div class="youtube-card-head"><span class="youtube-step result">02</span><div><label class="youtube-label">Progreso de la cola</label><p id="multi-shorts-overall">Esperando generación.</p></div><div class="multi-shorts-queue-head-actions"><button id="multi-shorts-reset" class="multi-shorts-reset" type="button">↻ Reiniciar todo</button><strong id="multi-shorts-overall-percent">0%</strong></div></div><div class="multi-shorts-progress"><i id="multi-shorts-progress-fill"></i></div><div id="multi-shorts-settings-summary" class="multi-shorts-settings-summary" aria-label="Configuración de la cola"></div><div class="multi-shorts-hardware"><div class="multi-shorts-hardware-head"><b>Recursos del equipo</b><span id="multi-shorts-metrics-status">Esperando métricas…</span></div><div class="multi-shorts-metric-grid"><div class="multi-shorts-metric"><label>GPU</label><b id="multi-shorts-metric-gpu">—</b><i><em id="multi-shorts-metric-gpu-bar"></em></i></div><div class="multi-shorts-metric"><label>VRAM</label><b id="multi-shorts-metric-vram">—</b><i><em id="multi-shorts-metric-vram-bar"></em></i></div><div class="multi-shorts-metric"><label>CPU</label><b id="multi-shorts-metric-cpu">—</b><i><em id="multi-shorts-metric-cpu-bar"></em></i></div><div class="multi-shorts-metric"><label>RAM</label><b id="multi-shorts-metric-ram">—</b><i><em id="multi-shorts-metric-ram-bar"></em></i></div></div></div><button id="multi-shorts-stop" class="secondary multi-shorts-stop hidden" type="button">Detener cola</button><nav id="multi-shorts-tabs" class="multi-shorts-tabs" role="tablist" aria-label="Shorts de la cola"></nav><div id="multi-shorts-workspace" class="multi-shorts-workspace"></div><div id="multi-shorts-queue-list"></div></div><div id="multi-shorts-results" class="multi-shorts-results hidden"><div class="section-head"><div><p class="eyebrow">RESULTADOS</p><h2>Videos listos para revisar y descargar.</h2></div></div><div id="multi-shorts-result-grid" class="multi-shorts-result-grid"></div></div></section>
+    <section id="view-canvas" class="view"><div class="section-head"><div><p class="eyebrow">ESPACIO DE NODOS</p><h2>Un lienzo. Todo el flujo.</h2></div><div class="canvas-actions"><label class="canvas-project-label">Proyecto<select id="canvas-project-select" aria-label="Proyecto del lienzo"><option value="">Sin proyectos</option></select></label><button class="canvas-add-node" id="canvas-add-prompt" type="button" disabled>＋ Instrucción</button><button class="canvas-add-node" id="canvas-add-model" type="button" disabled>＋ Modelo</button><input id="canvas-project-name" maxlength="80" placeholder="Nombre del proyecto" aria-label="Nombre del proyecto"><button class="canvas-add-node" id="canvas-run-button" type="button" disabled>Ejecutar flujo</button><button class="primary" id="new-project">Nuevo proyecto</button></div></div><p id="canvas-status" class="canvas-status" role="status">Los proyectos y nodos se guardan en tu cuenta.</p><div class="canvas-connect panel"><label>Desde<select id="canvas-edge-source" aria-label="Nodo de origen" disabled></select></label><label>Hacia<select id="canvas-edge-target" aria-label="Nodo de destino" disabled></select></label><button type="button" id="canvas-connect-button" class="canvas-add-node" disabled>Conectar nodos</button><span id="canvas-edge-status" role="status"></span></div><div id="canvas-board" class="canvas-board"><div class="canvas-grid"></div><div class="canvas-hint">Crea un proyecto para empezar a guardar nodos.</div></div><div id="canvas-edge-list" class="canvas-edge-list" aria-live="polite"></div><section id="canvas-result" class="canvas-result panel" aria-live="polite"><span class="muted">La salida del flujo aparecerá aquí.</span></section></section>
+    <section id="view-video-storyboard" class="view video-storyboard-view">
+      <div class="storyboard-welcome" role="region" aria-labelledby="storyboard-title">
+        <button class="storyboard-close" id="storyboard-close" type="button" aria-label="Cerrar">×</button>
+        <p class="eyebrow">FEYMANFIELD · VIDEO STORYBOARD</p>
+        <h2 id="storyboard-title">Welcome to Story Studio</h2>
+        <label class="storyboard-style-label" for="storyboard-style">Elige el estilo del storyboard</label>
+        <select id="storyboard-style" class="storyboard-style-select">
+          <option value="realistic">Realista</option>
+          <option value="custom">＋ Crear estilo personalizado</option>
+          <option value="3d-animation">Animación 3D</option>
+          <option value="2d-animation">Animación 2D</option>
+          <option value="charcoal">Carboncillo</option>
+          <option value="claymation">Animación con plastilina</option>
+          <option value="concept-sketch">Boceto conceptual</option>
+        </select>
+        <input class="storyboard-custom-style hidden" id="storyboard-custom-style" type="text" maxlength="80" placeholder="Describe el estilo visual" aria-label="Describe tu estilo personalizado de storyboard">
+        <ol class="storyboard-steps">
+          <li><span class="storyboard-step-number">1.</span><span class="storyboard-step-icon" aria-hidden="true">▤</span><span>Prepara tu guion</span></li>
+          <li><span class="storyboard-step-number">2.</span><span class="storyboard-step-icon" aria-hidden="true">♙</span><span>Crea tus personajes y ubicaciones</span></li>
+          <li><span class="storyboard-step-number">3.</span><span class="storyboard-step-icon" aria-hidden="true">▦</span><span>Visualiza tu storyboard</span></li>
+        </ol>
+        <button class="storyboard-start" id="storyboard-start" type="button">Comenzar</button>
+      </div>
+      <div class="storyboard-intake hidden" id="storyboard-intake">
+        <button class="storyboard-back" id="storyboard-intake-back" type="button">← Volver</button>
+        <p class="eyebrow">TALLER DE HISTORIAS · PASO 01</p><h2>¿Cómo quieres comenzar?</h2>
+        <div class="storyboard-intake-categories" id="storyboard-intake-categories"><button class="storyboard-intake-choice" data-storyboard-mode="develop"><span>✦</span><b>Desarrolla la idea</b><small>Cuéntanos tu premisa. OpenAI desarrollará la historia y, cuando la apruebes, la convertirá en guion visual.</small></button><button class="storyboard-intake-choice" data-storyboard-mode="complete"><span>▤</span><b>Guion completo</b><small>Pega un guion que ya preparaste. Lo usaremos tal como lo escribiste.</small></button></div>
+        <div class="storyboard-intake-duration"><label for="storyboard-intake-duration">Duración objetivo</label><select id="storyboard-intake-duration"><option value="30">30 segundos</option><option value="60" selected>1 minuto</option><option value="120">2 minutos</option><option value="300">5 minutos</option><option value="600">10 minutos</option></select></div>
+        <section class="storyboard-intake-panel hidden" id="storyboard-develop-panel"><button class="storyboard-back storyboard-mode-back" type="button">← Elegir otra opción</button><h3>Desarrolla la idea</h3><label for="storyboard-raw-idea">¿Qué quieres crear?</label><textarea id="storyboard-raw-idea" placeholder="Una farera descubre una señal que viene de las profundidades del mar…"></textarea><button class="storyboard-start" id="storyboard-develop-button" type="button">Desarrollar mi idea con OpenAI ↗</button><p class="storyboard-plan-status" id="storyboard-develop-status" role="status">OpenAI preparará una historia para que la revises.</p><div id="storyboard-story-approval" class="hidden"><label for="storyboard-developed-story">Revisa y edita la historia</label><textarea id="storyboard-developed-story"></textarea><button class="storyboard-start" id="storyboard-approve-story" type="button">Aprobar historia y escribir guion ↗</button></div></section>
+        <section class="storyboard-intake-panel hidden" id="storyboard-complete-panel"><button class="storyboard-back storyboard-mode-back" type="button">← Elegir otra opción</button><h3>Guion completo</h3><label for="storyboard-complete-script">Pega tu guion</label><textarea id="storyboard-complete-script" placeholder="Pega aquí el guion completo. FeymanField lo usará tal como viene."></textarea><button class="storyboard-start" id="storyboard-use-script" type="button">Usar este guion ↗</button><p class="storyboard-plan-status" id="storyboard-complete-status" role="status">El guion se abrirá en el editor sin que OpenAI lo reescriba.</p></section>
+      </div>
+      <div class="storyboard-workspace hidden" id="storyboard-workspace">
+        <div class="storyboard-editor-topbar">
+          <div class="storyboard-title-wrap"><button class="storyboard-back" id="storyboard-back" type="button" aria-label="Volver al taller de historias">←</button><input id="storyboard-story-title" value="Historia sin título" aria-label="Título de la historia"></div>
+          <nav class="storyboard-step-tabs" aria-label="Pasos para crear la historia"><button class="selected" data-storyboard-tab="script">1. Guion</button><button data-storyboard-tab="assets">2. Elementos</button><button data-storyboard-tab="storyboard">3. Storyboard</button></nav>
+          <div class="storyboard-top-controls"><label for="storyboard-workspace-style">Estilo</label><select id="storyboard-workspace-style" class="storyboard-style-select"><option value="realistic">Realista</option><option value="custom">＋ Crear estilo personalizado</option><option value="3d-animation">Animación 3D</option><option value="2d-animation">Animación 2D</option><option value="charcoal">Carboncillo</option><option value="claymation">Animación con plastilina</option><option value="concept-sketch">Boceto conceptual</option></select><input id="storyboard-workspace-custom" class="storyboard-custom-style hidden" type="text" maxlength="160" placeholder="Estilo personalizado" aria-label="Estilo visual personalizado"><button class="storyboard-more" type="button" aria-label="Más opciones de la historia">⋮</button></div>
+        </div>
+        <section class="storyboard-script-pane" id="storyboard-script-pane">
+        <div class="storyboard-format-toolbar" role="toolbar" aria-label="Formato del guion"><span>Formato:</span><button data-storyboard-format="H1">Título</button><button data-storyboard-format="H2">Escena</button><button data-storyboard-format="BLOCKQUOTE">Diálogo</button><button data-storyboard-format="H3">Transición</button><i></i><button data-storyboard-command="italic" aria-label="Cursiva"><em>I</em></button><button data-storyboard-command="underline" aria-label="Subrayado"><u>U</u></button><button data-storyboard-command="insertUnorderedList" aria-label="Lista con viñetas">☷</button><button data-storyboard-command="comment" aria-label="Insertar nota">▢</button><i></i><button data-storyboard-command="undo" aria-label="Deshacer">↶</button><button data-storyboard-command="redo" aria-label="Rehacer">↷</button></div>
+        <div class="storyboard-editor-canvas" id="storyboard-editor-canvas"><div id="storyboard-idea" class="storyboard-idea" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Guion de la historia" data-placeholder="Escribe tu guion o una idea para la historia…"></div></div>
+        <div class="storyboard-script-composer"><textarea id="storyboard-edit-request" placeholder="Describe la historia, edita escenas o cambia diálogos…" aria-label="Instrucciones para planear la historia"></textarea><button id="storyboard-plan" type="button" aria-label="Planear historia y storyboard">➜</button></div>
+        <div class="storyboard-plan-controls"><label>Duración objetivo<select id="storyboard-duration"><option value="30">30 segundos</option><option value="60" selected>1 minuto</option><option value="120">2 minutos</option><option value="300">5 minutos</option></select></label><p class="storyboard-plan-status" id="storyboard-plan-status" role="status">Escribe tu historia o idea y envíala para planear las escenas.</p></div>
+        </section>
+        <section class="storyboard-assets-pane hidden" id="storyboard-assets-pane" aria-label="Elementos de la historia">
+          <div class="storyboard-assets-heading"><div><p class="eyebrow">02 · DESARROLLO VISUAL</p><h2>Personajes, ubicaciones y objetos</h2><p>OpenAI analiza el guion final y prepara referencias visuales consistentes.</p><p class="storyboard-assets-era" id="storyboard-assets-era"></p></div><div class="storyboard-assets-heading-actions"><span class="storyboard-assets-style" id="storyboard-assets-style"></span><button class="storyboard-secondary" id="storyboard-assets-reanalyze" type="button">Actualizar época e instrucciones</button></div></div>
+          <p class="storyboard-assets-status" id="storyboard-assets-status" role="status">Analizando el guion para detectar los elementos principales…</p>
+          <aside class="storyboard-work-monitor hidden" id="storyboard-work-monitor" aria-live="polite">
+            <div class="storyboard-work-monitor-head"><span class="storyboard-work-pulse" id="storyboard-work-pulse"></span><b id="storyboard-work-title">Qwen Image</b><span id="storyboard-work-detail">Preparando generación…</span><strong id="storyboard-work-percent">0%</strong></div>
+            <div class="storyboard-work-progress"><i id="storyboard-work-progress-bar"></i></div>
+            <div class="storyboard-hardware-metrics">
+              <div><span>GPU</span><b id="storyboard-work-gpu">—</b><i><em id="storyboard-work-gpu-bar"></em></i></div>
+              <div><span>VRAM</span><b id="storyboard-work-vram">—</b><i><em id="storyboard-work-vram-bar"></em></i></div>
+              <div><span>CPU</span><b id="storyboard-work-cpu">—</b><i><em id="storyboard-work-cpu-bar"></em></i></div>
+              <div><span>RAM</span><b id="storyboard-work-ram">—</b><i><em id="storyboard-work-ram-bar"></em></i></div>
+            </div>
+          </aside>
+          <section class="storyboard-asset-group"><header><div><h3>Personajes</h3><small>Hasta cinco personajes principales; los extras aparecerán en los planos que los necesiten</small></div><button class="storyboard-secondary" data-storyboard-generate-group="characters">Generar personajes · Qwen Image</button></header><div class="storyboard-asset-grid" id="storyboard-characters-grid"></div></section>
+          <section class="storyboard-asset-group"><header><div><h3>Ubicaciones</h3><small>Espacios clave, arquitectura y atmósfera</small></div><button class="storyboard-secondary" data-storyboard-generate-group="locations">Generar ubicaciones · Qwen Image</button></header><div class="storyboard-asset-grid" id="storyboard-locations-grid"></div></section>
+          <section class="storyboard-asset-group"><header><div><h3>Objetos</h3><small>Objetos narrativos que deben conservar continuidad</small></div><button class="storyboard-secondary" data-storyboard-generate-group="props">Generar objetos · Qwen Image</button></header><div class="storyboard-asset-grid" id="storyboard-props-grid"></div></section>
+        </section>
+        <section class="storyboard-storyboard-pane hidden" id="storyboard-storyboard-pane" aria-label="Escenas del storyboard">
+          <div class="storyboard-plan-results hidden" id="storyboard-plan-results"></div>
+          <div class="storyboard-final-panel hidden" id="storyboard-final-panel"><button class="storyboard-start" id="storyboard-assemble" type="button" disabled>Ensamblar el video final</button><p id="storyboard-final-status" role="status">Genera el video de cada escena para ensamblar la película.</p><video id="storyboard-final-player" class="hidden" controls playsinline></video></div>
+        </section>
+      </div>
+    </section>
+    <section id="view-ideas-dibuja-ia" class="view ideas-draw-view" aria-label="Tus Ideas Dibuja con IA">
+      <div class="ideas-draw-heading"><div><p class="eyebrow">FEYMANFIELD · ESTUDIO DE IMAGEN</p><h2>Tus Ideas Dibuja con IA</h2></div><div class="ideas-heading-actions"><button type="button" id="ideas-new">Nuevo dibujo</button><button type="button" id="ideas-save">Guardar PNG</button><label class="ideas-file-button">Importar imagen<input id="ideas-import" type="file" accept="image/*"></label></div></div>
+      <div class="ideas-toolbar" role="toolbar" aria-label="Herramientas de dibujo">
+        <div class="ideas-tool-group" aria-label="Herramientas"><button type="button" class="ideas-tool selected" data-tool="pencil" title="Lápiz">✎<span>Lápiz</span></button><button type="button" class="ideas-tool" data-tool="marker" title="Plumón">▰<span>Plumón</span></button><button type="button" class="ideas-tool" data-tool="brush" title="Pincel">🖌<span>Pincel</span></button><button type="button" class="ideas-tool" data-tool="spray" title="Aerógrafo">⠿<span>Aerógrafo</span></button><button type="button" class="ideas-tool" data-tool="eraser" title="Borrador">⌫<span>Borrador</span></button><button type="button" class="ideas-tool" data-tool="pan" title="Mover lienzo">✥<span>Mover</span></button></div>
+        <label class="ideas-color-control">Color<input id="ideas-color" type="color" value="#242424"></label><label class="ideas-range-control">Grosor <b id="ideas-size-value">8</b><input id="ideas-size" type="range" min="1" max="100" value="8"></label><label class="ideas-range-control">Opacidad <b id="ideas-opacity-value">100%</b><input id="ideas-opacity" type="range" min="5" max="100" value="100"></label>
+        <div class="ideas-tool-actions"><button type="button" id="ideas-undo" title="Deshacer">↶</button><button type="button" id="ideas-redo" title="Rehacer">↷</button><button type="button" id="ideas-clear" title="Limpiar dibujo">Limpiar</button><label>Zoom <b id="ideas-zoom-value">100%</b><input id="ideas-zoom" type="range" min="50" max="200" value="100"></label></div>
+      </div>
+      <div class="ideas-draw-stage" id="ideas-stage"><canvas id="ideas-canvas" width="1920" height="1080" aria-label="Lienzo blanco de dibujo"></canvas><div class="ideas-stage-hint" id="ideas-stage-hint">Dibuja aquí · usa dos dedos o la herramienta Mover para desplazar</div></div>
+      <div class="ideas-bottom-bar"><label class="ideas-prompt-label">Describe la transformación<input id="ideas-prompt" type="text" maxlength="1200" placeholder="Por ejemplo: una criatura amable de cristal, iluminación cinematográfica…"></label><label>Estilo<select id="ideas-style"><option value="realista">Realista</option><option value="ilustracion">Ilustración editorial</option><option value="concept">Arte conceptual</option><option value="acuarela">Acuarela</option><option value="anime">Anime</option><option value="3d">3D cinematográfico</option><option value="comic">Cómic</option></select></label><label>Modelo de edición<select id="ideas-model"><option value="">Consultando modelos de Feyman Engine…</option></select><small id="ideas-model-note">Consultando catálogo…</small></label><label class="ideas-fidelity-label" id="ideas-fidelity-label">Fidelidad <b id="ideas-fidelity-value">65%</b><input id="ideas-fidelity" type="range" min="20" max="100" value="65"><small>Más alto conserva más del dibujo</small></label><button type="button" class="primary" id="ideas-transform">Transformar dibujo con IA <span>↗</span></button>
+      </div>
+      <div class="ideas-result-panel hidden" id="ideas-result-panel"><div class="ideas-result-heading"><div><p class="eyebrow">RESULTADO</p><h3>Tu dibujo transformado</h3></div><div><button type="button" id="ideas-regenerate">Generar otra versión</button><button type="button" id="ideas-download-result">Descargar imagen</button><button type="button" id="ideas-to-video">Enviar al módulo de video ↗</button></div></div><div class="ideas-comparison"><figure><figcaption>Dibujo original</figcaption><img id="ideas-original-preview" alt="Dibujo original"></figure><figure><figcaption>Imagen generada</figcaption><div id="ideas-generated-wrap"><img id="ideas-generated-preview" alt="Imagen generada"></div></figure></div><p id="ideas-generation-status" role="status">Preparado para generar.</p></div>
+    </section>
+    <section id="view-kdp-books" class="view kdp-books-view" aria-label="Libros de Colorear Amazon KDP">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">AMAZON KDP · LIBROS DE COLOREAR 300 DPI</p>
+          <h2>Crea libros infantiles listos para publicar en KDP.</h2>
+          <p class="muted">Elige el tema, edad, número de dibujos y tamaño oficial. Genera interior B/N limpio y portada completa con lomo exacto.</p>
+        </div>
+        <div class="kdp-recent-wrap">
+          <select id="kdp-recent-select" aria-label="Libros KDP guardados">
+            <option value="">— Libros guardados —</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="panel kdp-form-panel">
+        <div class="kdp-form-grid">
+          <label>Tema del libro
+            <select id="kdp-theme"></select>
+          </label>
+          <label id="kdp-custom-theme-wrap" class="hidden">Tema personalizado
+            <input id="kdp-custom-theme" type="text" maxlength="120" placeholder="Ej. Capibaras astronautas en la luna">
+          </label>
+          <label>Edad objetivo (ajusta grosor de línea y detalle)
+            <select id="kdp-age"></select>
+          </label>
+          <label>Estilo de ilustración
+            <select id="kdp-style"></select>
+          </label>
+          <label>Número de páginas
+            <select id="kdp-count">
+              <option value="30">30 páginas</option>
+              <option value="40">40 páginas</option>
+              <option value="50" selected>50 páginas</option>
+              <option value="60">60 páginas</option>
+              <option value="70">70 páginas</option>
+              <option value="80">80 páginas (con texto en lomo)</option>
+              <option value="90">90 páginas (con texto en lomo)</option>
+              <option value="100">100 páginas (con texto en lomo)</option>
+              <option value="110">110 páginas (con texto en lomo)</option>
+            </select>
+          </label>
+          <label>Tamaño Amazon KDP (Trim Size)
+            <select id="kdp-trim"></select>
+          </label>
+          <label>Sangrado (Bleed)
+            <select id="kdp-bleed">
+              <option value="false" selected>Sin sangrado (No Bleed) — Recomendado</option>
+              <option value="true">Con sangrado (Bleed · +0.125" bordes)</option>
+            </select>
+          </label>
+          <label>Idioma del libro
+            <select id="kdp-language">
+              <option value="es" selected>Español</option>
+              <option value="en">Inglés (English)</option>
+            </select>
+          </label>
+          <label>Planificador de escenas y metadatos
+            <select id="kdp-planner">
+              <option value="openai" selected>OpenAI Platform (gpt-4o-mini) — Recomendado</option>
+              <option value="local">LLM Local (CPU · gemma-4-E4B)</option>
+            </select>
+          </label>
+          <label>Título personalizado (opcional)
+            <input id="kdp-title" type="text" maxlength="140" placeholder="Déjalo vacío para sugerencia automática">
+          </label>
+          <label>Autor o editorial (opcional)
+            <input id="kdp-author" type="text" maxlength="100" placeholder="Ej. Editorial Pequeños Artistas">
+          </label>
+        </div>
+
+        <div class="kdp-creative-row">
+          <label class="kdp-idea-wrap">Idea o historia del libro (opcional — el LLM la combinará con los demás ajustes)
+            <textarea id="kdp-idea" class="kdp-scene-input" rows="3" maxlength="2000" placeholder="Ej. Un perrito astronauta llamado Max que visita diferentes planetas y hace amigos espaciales en cada página…"></textarea>
+          </label>
+          <div class="kdp-ref-box">
+            <span class="kdp-ref-title">Imagen de referencia (opcional · personaje o estilo)</span>
+            <div class="kdp-ref-controls">
+              <label class="kdp-ref-drop" id="kdp-ref-drop">
+                <input type="file" id="kdp-ref-file" accept="image/png,image/jpeg,image/webp">
+                <img id="kdp-ref-preview" class="hidden" alt="Referencia KDP">
+                <span id="kdp-ref-label">+ Subir imagen de personaje o estilo</span>
+              </label>
+              <div class="kdp-ref-meta">
+                <label>Cómo usar la referencia
+                  <select id="kdp-ref-mode">
+                    <option value="character" selected>Mantener mismo personaje en todo el libro</option>
+                    <option value="style">Copiar solo el estilo de dibujo</option>
+                  </select>
+                </label>
+                <div class="kdp-ref-actions">
+                  <small id="kdp-ref-status" class="muted">Sin imagen de referencia.</small>
+                  <button type="button" class="secondary hidden" id="kdp-ref-clear">Quitar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="kdp-checks-row">
+          <label class="kdp-check"><input type="checkbox" id="kdp-single-sided" checked> Impresión a 1 cara (página trasera en blanco anti-traspaso)</label>
+          <label class="kdp-check"><input type="checkbox" id="kdp-inc-title" checked> Portadilla con título</label>
+          <label class="kdp-check"><input type="checkbox" id="kdp-inc-belongs" checked> Página "Este libro pertenece a…"</label>
+          <label class="kdp-check"><input type="checkbox" id="kdp-inc-copyright" checked> Página de derechos</label>
+          <label class="kdp-check"><input type="checkbox" id="kdp-inc-colortest" checked> Página de prueba de colores</label>
+        </div>
+
+        <div id="kdp-spec-live" class="kdp-spec-live"></div>
+
+        <div class="kdp-form-footer">
+          <button type="button" class="primary" id="kdp-plan-btn">✦ Planificar libro y escenas <span>↗</span></button>
+          <span id="kdp-plan-status" class="muted" role="status">Configura tu libro y pulsa Planificar para revisar las escenas antes de generar.</span>
+        </div>
+      </div>
+
+      <div id="kdp-workspace" class="kdp-workspace hidden"></div>
+    </section>
+    <section id="view-ai-courses" class="view ai-courses-view" aria-label="Fábrica de Cursos IA (KDP a Color + Video Híbrido)">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">FEYMANFIELD · FÁBRICA DE CURSOS ONLINE</p>
+          <h2>Cursos IA: Manual KDP a Color + Video 1080p.</h2>
+          <p class="muted">Desarrolla ideas de cursos desde cero a experto, clona o elige una voz de tu biblioteca y genera el manual PDF a color (300 DPI) + video híbrido de 10+ minutos listo para vender.</p>
+        </div>
+        <span class="workflow-badge">KDP COLOR + VIDEO HÍBRIDO</span>
+      </div>
+
+      <div class="aic-panel">
+        <h3 class="aic-step-title"><span class="aic-step-num">1</span> Tema o Idea Base → Desarrollar Opciones</h3>
+        <div class="aic-seed-row">
+          <input id="aic-topic-seed" type="text" placeholder="Ej.: Usar IA con Excel para oficina desde cero, IA para redactar correos e informes…">
+          <button type="button" class="primary" id="aic-develop-btn">✦ Desarrollar ideas</button>
+        </div>
+        <div class="aic-grid">
+          <div class="aic-field">
+            <label for="aic-level">Nivel del curso</label>
+            <select id="aic-level"></select>
+          </div>
+          <div class="aic-field">
+            <label for="aic-focus">Enfoque / Área</label>
+            <select id="aic-focus"></select>
+          </div>
+          <div class="aic-field">
+            <label for="aic-duration">Duración objetivo del video (estándar: 25 min)</label>
+            <input id="aic-duration" type="number" min="10" max="60" value="25">
+          </div>
+          <div class="aic-field">
+            <label for="aic-modules-count">Número de módulos</label>
+            <input id="aic-modules-count" type="number" min="4" max="8" value="6">
+          </div>
+        </div>
+        <p id="aic-ideas-status" class="muted" style="margin-top:10px" role="status">Escribe una idea corta y pulsa "Desarrollar ideas" para recibir 6 propuestas comerciales de curso.</p>
+        <div id="aic-ideas-grid" class="aic-ideas-grid hidden"></div>
+      </div>
+
+      <div class="aic-panel">
+        <h3 class="aic-step-title"><span class="aic-step-num">2</span> Biblioteca de Voces, Modelo de Video y Diseño KDP a Color</h3>
+        <div class="aic-grid">
+          <div class="aic-field">
+            <label for="aic-course-title">Título del curso (puedes editarlo)</label>
+            <input id="aic-course-title" type="text" placeholder="Se llena al elegir una idea o escríbelo directo">
+          </div>
+          <div class="aic-field">
+            <label for="aic-course-subtitle">Subtítulo comercial</label>
+            <input id="aic-course-subtitle" type="text" placeholder="Guía práctica paso a paso para oficina">
+          </div>
+          <div class="aic-field">
+            <label for="aic-author">Autor / Academia</label>
+            <input id="aic-author" type="text" value="TensorTech Academy">
+          </div>
+          <div class="aic-field">
+            <label>Logo de Academia en Portada y Video (TensorTech Academy)</label>
+            <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+              <img id="aic-brand-logo-preview" src="/api/courses/brand-logo" alt="Logo Academia" style="width:46px;height:46px;object-fit:contain;border-radius:10px;background:#091422;border:1px solid rgba(16,168,116,.5);padding:3px" onerror="this.style.opacity='0.3'">
+              <label class="secondary" for="aic-brand-logo-file" style="cursor:pointer;padding:8px 12px;border-radius:10px;font-size:.82rem;margin:0">📤 Cambiar logo PNG</label>
+              <input id="aic-brand-logo-file" type="file" accept="image/png,image/jpeg,image/webp" class="hidden">
+              <span id="aic-brand-logo-status" class="muted" style="font-size:.78rem">Logo activo en portada y manual</span>
+            </div>
+          </div>
+          <div class="aic-field">
+            <label for="aic-cover-model">Modelo de Imagen para Portada</label>
+            <select id="aic-cover-model">
+              <option value="qwen_image_21_7B_turbo" selected>Qwen Image 2.1 Turbo 7B (Rápido · Recomendado)</option>
+              <option value="krea2_turbo">Gonza Lomo Krea 2 v4.0 · FP8</option>
+              <option value="qwen_image_2512_20B">Qwen Image 2512 Release 20B</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="aic-grid">
+          <div class="aic-field">
+            <label for="aic-voice">Biblioteca de Voces (OmniVoice · speed = 1.0)</label>
+            <div class="aic-voice-row">
+              <select id="aic-voice"></select>
+              <button type="button" class="secondary" id="aic-refresh-voices-btn" title="Recargar voces">↻</button>
+              <button type="button" class="secondary" id="aic-toggle-voice-drawer-btn">+ Clonar voz</button>
+            </div>
+            <audio id="aic-voice-preview" class="aic-voice-preview hidden" controls preload="none"></audio>
+          </div>
+          <div class="aic-field">
+            <label for="aic-video-model">Modelo de Video local (Feyman Engine)</label>
+            <select id="aic-video-model"></select>
+          </div>
+          <div class="aic-field">
+            <label for="aic-video-mode">Modo de Video</label>
+            <select id="aic-video-mode"></select>
+          </div>
+          <div class="aic-field">
+            <label for="aic-trim">Formato Manual PDF KDP a Color (300 DPI)</label>
+            <select id="aic-trim"></select>
+          </div>
+          <div class="aic-field">
+            <label for="aic-theme">Paleta Editorial a Color (PDF + Slides)</label>
+            <select id="aic-theme"></select>
+          </div>
+        </div>
+
+        <div id="aic-voice-drawer" class="aic-voice-drawer hidden">
+          <strong>🎙️ Clonar y guardar nueva voz en tu biblioteca</strong>
+          <p class="muted" style="margin:4px 0 10px;font-size:.82rem">Sube un audio limpio de 5–15 segundos (MP3, WAV o M4A), ponle nombre y quedará guardada en el dropdown para todos tus cursos.</p>
+          <div class="aic-grid">
+            <div class="aic-field">
+              <label for="aic-new-voice-name">Nombre de la voz</label>
+              <input id="aic-new-voice-name" type="text" placeholder="Ej.: Nombre del narrador, Instructora Sofía…">
+            </div>
+            <div class="aic-field">
+              <label for="aic-new-voice-file">Archivo de audio de muestra</label>
+              <input id="aic-new-voice-file" type="file" accept="audio/*">
+            </div>
+          </div>
+          <div class="aic-actions-bar" style="margin-top:10px">
+            <button type="button" class="primary" id="aic-save-voice-btn">Guardar voz en Biblioteca</button>
+            <span id="aic-new-voice-status" class="muted" role="status"></span>
+          </div>
+        </div>
+
+        <div class="aic-actions-bar" style="margin-top:16px">
+          <button type="button" class="primary" id="aic-plan-btn">✦ Planificar Curso Completo (Temario + Prompts + Guion) <span>↗</span></button>
+          <span id="aic-plan-status" class="muted" role="status">Revisa el temario y guion calibrado antes de lanzar la GPU.</span>
+        </div>
+      </div>
+
+      <div id="aic-workspace" class="hidden"></div>
+
+      <div class="aic-panel">
+        <h3 class="aic-step-title">📂 Tus Cursos Creados</h3>
+        <div id="aic-history-list" class="aic-history-list"></div>
+      </div>
+    </section>
+    <section id="view-novel-studio" class="view novel-view" aria-label="Estudio de Novelas y Continuidad Literaria">
+      <div class="nov-header">
+        <div>
+          <p class="eyebrow">FEYMANFIELD · PROTOCOLO DE LOS PUNTOS CONECTADOS</p>
+          <h2>🖋️ Estudio de Novelas &amp; Biblia de Continuidad</h2>
+          <p class="muted" style="margin:0">Biblia viva (CANON / PROPUESTA / RESERVADO), Ficha Maestra de 18 elementos, relectura íntegra automática, auditoría de continuidad y exportación KDP 6×9" + Audiolibro OmniVoice.</p>
+        </div>
+        <div class="nov-toolbar">
+          <select id="nov-select" title="Novela activa"></select>
+          <select id="nov-model-select" title="Modelo OpenAI"></select>
+          <input id="nov-target-words" type="number" min="1500" max="5500" step="250" value="3500" style="width:96px" title="Palabras objetivo por episodio">
+          <button type="button" class="secondary" id="nov-new-novel-btn">+ Nueva Novela</button>
+        </div>
+      </div>
+
+      <div class="nov-tabs" role="tablist">
+        <button type="button" class="nov-tab active" data-tab="bible">📜 Biblia &amp; Temporadas</button>
+        <button type="button" class="nov-tab" data-tab="vault">👥 Personajes, Semillas &amp; Cronología</button>
+        <button type="button" class="nov-tab" data-tab="episodes">✍️ Episodios &amp; Ficha 18 Elementos</button>
+        <button type="button" class="nov-tab" data-tab="export">📚 Libro KDP 6×9" &amp; Audiolibro</button>
+      </div>
+
+      <div id="nov-content"></div>
+    </section>
+    <section id="view-influencer-studio" class="view influencer-studio-view" aria-label="Estudio de Influencer SFW (Fotos HQ y Videos por Lotes)">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">FEYMANFIELD · ESTUDIO EDITORIAL SFW</p>
+          <h2>Influencer Studio: Fotos Alta Calidad + Videos por Lotes.</h2>
+          <p class="muted">Sube el rostro de tu influencer virtual, elige modelo de imagen/video y sus LoRAs, y produce sesiones fotográficas editoriales SFW + lotes de videos coherentes (ej. 4 videos de 1:30 min).</p>
+        </div>
+        <span class="workflow-badge">SFW · FOTOS HQ + VIDEOS</span>
+      </div>
+
+      <div class="inf-panel">
+        <h3 class="inf-step-title"><span class="inf-step-num">1</span> Identidad de la Influencer (Rostro de Referencia)</h3>
+        <div class="inf-profile-bar">
+          <img id="inf-profile-preview" class="inf-face-thumb hidden" alt="Rostro de referencia">
+          <div class="inf-field" style="flex:1;min-width:220px">
+            <label for="inf-profile">Biblioteca de Influencers</label>
+            <div class="inf-row">
+              <select id="inf-profile" style="flex:1"></select>
+              <button type="button" class="secondary" id="inf-jump-album-btn">🖼️ Ver Álbum</button>
+              <button type="button" class="secondary" id="inf-toggle-profile-btn">+ Nueva Influencer</button>
+            </div>
+            <small id="inf-profile-desc" class="muted"></small>
+          </div>
+        </div>
+
+        <div id="inf-profile-drawer" class="inf-drawer hidden">
+          <strong>📸 Guardar nuevo perfil de influencer</strong>
+          <div class="inf-grid">
+            <div class="inf-field">
+              <label for="inf-new-name">Nombre de la influencer</label>
+              <input id="inf-new-name" type="text" placeholder="Ej.: Sofía Viajes, Valeria Moda…">
+            </div>
+            <div class="inf-field">
+              <label for="inf-new-face">Foto clara del rostro (PNG / JPG / WebP)</label>
+              <input id="inf-new-face" type="file" accept="image/*">
+            </div>
+            <div class="inf-field">
+              <label for="inf-new-appearance">Descripción breve (cabello, estilo, rasgos)</label>
+              <input id="inf-new-appearance" type="text" placeholder="Ej.: joven cabello castaño ondulado, estilo europeo casual elegante">
+            </div>
+          </div>
+          <div class="inf-actions-bar" style="margin-top:10px">
+            <button type="button" class="primary" id="inf-save-profile-btn">Guardar Influencer</button>
+            <span id="inf-new-profile-status" class="muted" role="status"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="inf-panel">
+        <h3 class="inf-step-title"><span class="inf-step-num">2</span> Tema / Escenario → Desarrollar Ideas</h3>
+        <div class="inf-row">
+          <input id="inf-theme-seed" type="text" placeholder="Ej.: Paseando por Roma al atardecer, Café en París, Viaje por Costa Amalfitana…">
+          <select id="inf-style" style="max-width:260px"></select>
+          <button type="button" class="primary" id="inf-develop-btn">✦ Desarrollar ideas</button>
+        </div>
+        <p id="inf-ideas-status" class="muted" style="margin-top:8px" role="status">Escribe un destino o concepto lifestyle y pulsa "Desarrollar ideas".</p>
+        <div id="inf-ideas-grid" class="inf-ideas-grid hidden"></div>
+      </div>
+
+      <div class="inf-panel">
+        <h3 class="inf-step-title"><span class="inf-step-num">3</span> Modelos, LoRAs, Sesión de Fotos HQ y Lote de Videos</h3>
+        <div class="inf-grid">
+          <div class="inf-field">
+            <label for="inf-project-title">Título de la campaña / sesión</label>
+            <input id="inf-project-title" type="text" placeholder="Se llena al elegir una idea o escríbelo">
+          </div>
+          <div class="inf-field">
+            <label for="inf-ratio">Formato / Relación de aspecto</label>
+            <select id="inf-ratio"></select>
+          </div>
+          <div class="inf-field">
+            <label for="inf-quality">Calidad fotográfica</label>
+            <select id="inf-quality"></select>
+          </div>
+          <div class="inf-field">
+            <label for="inf-photo-count">Cantidad de fotos HQ (4–20)</label>
+            <input id="inf-photo-count" type="number" min="4" max="20" value="8">
+          </div>
+          <div class="inf-field">
+            <label for="inf-video-count">Cantidad de videos (0–8)</label>
+            <input id="inf-video-count" type="number" min="0" max="8" value="4">
+          </div>
+          <div class="inf-field">
+            <label for="inf-vid-duration">Duración por cada video</label>
+            <select id="inf-vid-duration"></select>
+          </div>
+          <div class="inf-field">
+            <label for="inf-img-model">Modelo de Imagen (Feyman Engine)</label>
+            <select id="inf-img-model"></select>
+          </div>
+          <div class="inf-field">
+            <label for="inf-vid-model">Modelo de Video (Feyman Engine)</label>
+            <select id="inf-vid-model"></select>
+          </div>
+          <div class="inf-field">
+            <label for="inf-vid-steps">⚡ Pasos de Video (Steps)</label>
+            <select id="inf-vid-steps">
+              <option value="" selected>Auto (recomendado)</option>
+              <option value="4">4 pasos · Turbo</option>
+              <option value="6">6 pasos</option>
+              <option value="8">8 pasos · Rápido</option>
+              <option value="10">10 pasos</option>
+              <option value="12">12 pasos · Balance</option>
+              <option value="16">16 pasos</option>
+              <option value="20">20 pasos · Alta</option>
+            </select>
+          </div>
+          <div class="inf-field">
+            <label for="inf-voice">Voz vlog opcional (Biblioteca OmniVoice)</label>
+            <select id="inf-voice"></select>
+          </div>
+        </div>
+
+        <div class="inf-loras-grid">
+          <div class="inf-field">
+            <label>LoRAs para Imagen (activa y ajusta peso)</label>
+            <div id="inf-img-loras-box" class="inf-loras-card"></div>
+          </div>
+          <div class="inf-field">
+            <label>LoRAs para Video (activa y ajusta peso)</label>
+            <div id="inf-vid-loras-box" class="inf-loras-card"></div>
+          </div>
+        </div>
+
+        <div class="inf-actions-bar" style="margin-top:16px">
+          <button type="button" class="primary" id="inf-plan-btn">✦ Planificar Sesión de Fotos y Videos <span>↗</span></button>
+          <span id="inf-plan-status" class="muted" role="status">Revisa los prompts de fotos y escenas de video antes de usar la GPU.</span>
+        </div>
+      </div>
+
+      <div id="inf-workspace" class="hidden"></div>
+
+      <div class="inf-panel" id="inf-album-panel">
+        <div class="inf-album-head">
+          <div class="inf-album-title-wrap">
+            <img id="inf-album-avatar" class="inf-album-avatar hidden" alt="Influencer">
+            <div>
+              <h3 class="inf-step-title" style="margin:0">🖼️ Álbum de <span id="inf-album-name">la Influencer</span></h3>
+              <small id="inf-album-stats" class="muted">Selecciona una influencer para ver todas sus fotos y videos.</small>
+            </div>
+          </div>
+          <div class="inf-album-controls">
+            <div class="inf-album-tabs" role="tablist">
+              <button type="button" class="inf-album-tab active" data-filter="all">Todo</button>
+              <button type="button" class="inf-album-tab" data-filter="photos">📸 Fotos</button>
+              <button type="button" class="inf-album-tab" data-filter="videos">🎬 Videos</button>
+            </div>
+            <a id="inf-album-zip-btn" class="inf-dl-btn primary hidden" href="#">📦 Descargar Álbum (.ZIP)</a>
+          </div>
+        </div>
+        <div id="inf-album-content" class="inf-album-content"></div>
+      </div>
+
+      <div class="inf-panel">
+        <h3 class="inf-step-title">📂 Historial de Sesiones Influencer</h3>
+        <div id="inf-history-list" class="inf-history-list"></div>
+      </div>
+    </section>
+    <section id="view-prompt-master" class="view prompt-master-view" aria-label="Prompt Master · Estudio de Prompts Cinematográficos"></section>
+    <section id="view-vision-prompt" class="view vision-prompt-view" aria-label="Imagen a Prompt · Qwen3-VL 4B Local"></section>
+    <section id="view-podcast-studio" class="view podcast-studio-view" aria-label="Podcast Studio · Video-Podcast con Lip-Sync (LTX 10s / H3 5s)"></section>
+    <section id="view-docu-studio" class="view docu-studio-view" aria-label="DocuStudio · Documentales Largos con Clips de Internet e Imágenes IA"></section>
+    <section id="view-sfx-studio" class="view sfx-studio-view" aria-label="SFX Studio · Efectos Especiales, Foley y Mezcla Auto-Ducking"></section>
+    <section id="view-models" class="view"><div class="section-head"><div><p class="eyebrow">BIBLIOTECA DE MODELOS</p><h2>Modelos y destinos.</h2></div><span class="muted">Los pesos grandes van fuera del sistema</span></div><div id="models-list" class="model-grid"></div></section>
+    <section id="view-history" class="view"><div class="section-head"><div><p class="eyebrow">RESULTADOS</p><h2>Historial de generaciones.</h2></div></div><div id="history-list" class="history-list"></div></section>
+    <section id="view-api" class="view"><div class="api-card"><p class="eyebrow">HERRAMIENTAS PARA DESARROLLADORES</p><h2>Conecta tus agentes.</h2><p>API OpenAPI local preparada para integrar ComfyUI y otros proveedores.</p><pre>POST /api/generations
+{
+  "prompt": "una toma cinematográfica de un producto",
+  "model_id": "demo-image",
+  "kind": "image",
+  "ratio": "16:9"
+}</pre><a href="/docs" target="_blank">Abrir documentación de la API ↗</a></div></section>
+    <section id="view-audio-studio" class="view"><div id="audio-clone-root"></div><div id="audio-design-root" class="hidden"></div><div id="audio-vault-root" class="hidden"></div><div id="audio-audiobook-root" class="hidden"></div><div class="section-head" id="audio-module-header"><div><p class="eyebrow">FEYMANFIELD · ESTUDIO DE AUDIO</p><h2 id="audio-studio-heading">AudioStudio</h2><p class="muted">Espacio de trabajo de audio seleccionado.</p></div><span class="workflow-badge">FLUJO DE AUDIO</span></div><div class="panel audio-module-panel" id="audio-module-placeholder"><span class="audio-module-icon">♫</span><div><h3 id="audio-studio-module">Selecciona una herramienta</h3><p id="audio-studio-description">Elige una opción en el menú AudioStudio para abrir su espacio de trabajo.</p></div></div></section>
+    <section id="view-faymanlive" class="view"></section>
+  </main>
+</div><div class="credits-overlay hidden" id="credits-overlay" aria-hidden="true"><section class="credits-card" role="dialog" aria-modal="true" aria-labelledby="credits-title"><button class="credits-close" id="credits-close" type="button" aria-label="Cerrar">×</button><img class="credits-emblem" src="/assets/neon-fotons-creative-credits-emblem.png" alt="Emblema neon de Fotons"><p class="credits-kicker">FEYMANFIELD · CRÉDITOS CREATIVOS</p><h2 id="credits-title">Tu imaginación tiene energía.</h2><p id="credits-intro" class="credits-intro">Cada mes recibes crédito gratis para crear.</p><div class="credits-balance-card"><img src="/assets/neon-fotons-creative-credits-emblem.png" alt=""><div><small>SALDO DISPONIBLE</small><b><span id="credits-modal-balance">2,000</span> <span id="credits-unit">Fotons</span></b><em id="credits-cycle-label">2,000 Fotons gratis cada mes</em></div></div><div class="credits-costs"><div><span>Imagen</span><b>1 <img src="/assets/neon-fotons-creative-credits-emblem.png" alt=""> Foton</b></div><div><span>Video</span><b>5 <img src="/assets/neon-fotons-creative-credits-emblem.png" alt=""> Fotons</b></div><div><span>Audio</span><b>1 <img src="/assets/neon-fotons-creative-credits-emblem.png" alt=""> Foton</b></div></div><p class="credits-note" id="credits-note">Al agotarse tu saldo, las creaciones se pausan hasta recibir una recarga.</p><form class="credits-admin hidden" id="credits-admin"><label>Usuario de la cuenta<input id="credits-admin-user" autocomplete="off"></label><label>Cantidad<input id="credits-admin-amount" type="number" min="1" max="20000" value="2000" required></label><button type="submit">Asignar crédito</button><small id="credits-admin-status" role="status"></small></form><button class="credits-confirm" id="credits-confirm" type="button">Entendido, entrar</button></section></div><div id="image-lightbox" class="image-lightbox"><button id="lightbox-close" aria-label="Cerrar">×</button><img id="lightbox-image" alt="Resultado ampliado"></div><div id="toast" class="toast"></div><script src="/assets/app.js?v=20261224-fileinput1"></script><script src="/assets/multi-shorts.js?v=20261223-h3dwd1"></script><script src="/assets/long-youtube.js?v=20261223-h3dwd1"></script><script src="/assets/scail-video-tools.js?v=20261112-video-upscale6"></script><script src="/assets/video-upscale.js?v=20261112-video-upscale6"></script><script src="/assets/image-inpaint.js?v=20261111-inpaint1"></script><script src="/assets/image-outpaint.js?v=20261112-outpaint1"></script><script src="/assets/image-upscale.js?v=20261212-rtx-image-upscale2"></script><script src="/assets/short-scrollbar.js?v=20261110-1"></script><script src="/assets/short-audio-player.js?v=20261110-1"></script><script src="/assets/ideas-dibuja.js?v=20261105-5"></script><script src="/assets/audio-clone.js?v=20261107-5"></script><script src="/assets/audio-design.js?v=20261107-6"></script><script src="/assets/audio-vault.js?v=20261107-4"></script><script src="/assets/audio-music.js?v=20261112-1"></script><script src="/assets/audio-sound-effects.js?v=20261112-1"></script><script src="/assets/audio-mixer.js?v=20261112-1"></script><script src="/assets/audio-revoice.js?v=20261112-1"></script><script src="/assets/audio-audiobook.js?v=20261129-1"></script><script src="/assets/kdp-books.js?v=20261127-4"></script><script src="/assets/ai-courses.js?v=20261202-v6tta"></script><link rel="stylesheet" href="/assets/ai-courses.css?v=20261129-v2"><script src="/assets/novel-studio.js?v=20261129-2"></script><link rel="stylesheet" href="/assets/novel-studio.css?v=20261129-1"><script src="/assets/influencer-studio.js?v=20261204-steps1"></script><link rel="stylesheet" href="/assets/influencer-studio.css?v=20261128-3"><script src="/assets/prompt-master.js?v=20261204-3"></script><link rel="stylesheet" href="/assets/prompt-master.css?v=20261204-1"><script src="/assets/vision-prompt.js?v=20261223-vl1"></script><link rel="stylesheet" href="/assets/vision-prompt.css?v=20261223-vl1"><script src="/assets/podcast-studio.js?v=20261224-10saudio"></script><link rel="stylesheet" href="/assets/podcast-studio.css?v=20261220-flowhd2"><script src="/assets/docu-studio.js?v=20261218-5"></script><link rel="stylesheet" href="/assets/docu-studio.css?v=20261218-4"><script src="/assets/lora-tooltips.js?v=20261204-1"></script><script src="/assets/film-storyboard-pro.js?v=20261204-1"></script><link rel="stylesheet" href="/assets/film-storyboard-pro.css?v=20261204-1"><script src="/assets/sfx-studio.js?v=20261204-1"></script><link rel="stylesheet" href="/assets/sfx-studio.css?v=20261204-1"><script src="/assets/queue-status.js?v=20261127-2"></script><link rel="stylesheet" href="/assets/agent-chat.css?v=20261216-agent4"><script src="/assets/agent-chat.js?v=20261216-agent4"></script>
+<div id="settings-modal" class="settings-overlay hidden" aria-hidden="true"><section class="settings-card" role="dialog" aria-modal="true" aria-labelledby="settings-title"><header class="settings-head"><div><p class="eyebrow">CONFIGURACIÓN LOCAL</p><h2 id="settings-title">Ajustes de FeymanField</h2><p>Los secretos se guardan en un archivo local con permisos privados y no se incluyen en Git.</p></div><button type="button" id="settings-close" aria-label="Cerrar">×</button></header><form id="settings-form"><fieldset><legend>Perfil</legend><label>Usuario predeterminado<input name="default_user" autocomplete="off"></label><label>Nombre visible<input name="display_name" autocomplete="name"></label></fieldset><fieldset><legend>Servicios</legend><label>URLs de Feyman Engine<input name="engine_urls" placeholder="http://127.0.0.1:42014"></label><label>Strata URL<input name="strata_url" placeholder="http://localhost:8080"></label><label>URL pública de MCP<input name="mcp_public_url" placeholder="https://mcp.example.com"></label><label>URI de retorno OAuth de YouTube<input name="youtube_redirect_uri" placeholder="https://example.com/oauth/callback"></label></fieldset><fieldset><legend>Rutas locales</legend><label>Checkpoints<input name="checkpoints_dir" placeholder="Ruta local a checkpoints"></label><label>LoRAs<input name="loras_dir" placeholder="Ruta local a LoRAs"></label><label>Modelos PI-H3<input name="pi_h3_models_dir"></label><label>Modelo OmniVoice<input name="omnivoice_model_dir"></label><label>Modelo de prompts<input name="prompt_model_path"></label></fieldset><fieldset><legend>Agente</legend><label>Modo<select name="agent_mode"><option value="hermes">Hermes</option><option value="llm">API LLM</option></select></label><label>Binario Hermes<input name="hermes_bin" placeholder="hermes"></label><label>URL LLM<input name="llm_remote_url"></label><label>Modelo LLM<input name="llm_model_id"></label></fieldset><fieldset><legend>Credenciales (opcionales)</legend><p>Deja un campo vacío para conservar su valor actual.</p><label>YouTube Client ID<input name="youtube_client_id" type="password" autocomplete="new-password"></label><label>YouTube Client Secret<input name="youtube_client_secret" type="password" autocomplete="new-password"></label><label>YouTube Refresh Token<input name="youtube_refresh_token" type="password" autocomplete="new-password"></label><label>OpenAI API Key<input name="openai_api_key" type="password" autocomplete="new-password"></label><label>MCP Bearer Token<input name="mcp_bearer_token" type="password" autocomplete="new-password"></label><div id="settings-secret-status" class="settings-secret-status"></div><label class="settings-clear"><input type="checkbox" name="clear_youtube_client_id"> Borrar YouTube Client ID</label><label class="settings-clear"><input type="checkbox" name="clear_youtube_client_secret"> Borrar YouTube Client Secret</label><label class="settings-clear"><input type="checkbox" name="clear_youtube_refresh_token"> Borrar YouTube Refresh Token</label><label class="settings-clear"><input type="checkbox" name="clear_openai_api_key"> Borrar OpenAI API Key</label><label class="settings-clear"><input type="checkbox" name="clear_mcp_bearer_token"> Borrar MCP Bearer Token</label></fieldset><footer><span id="settings-message" role="status"></span><button type="submit" class="primary">Guardar ajustes</button></footer></form></section></div>
+<div id="agent-settings-modal" class="agent-settings-overlay hidden" aria-hidden="true">
+  <section class="agent-settings-card" role="dialog" aria-modal="true" aria-labelledby="agent-settings-title">
+    <header class="agent-settings-head">
+      <div>
+        <p class="eyebrow">CONFIGURACIÓN DEL AGENTE IA</p>
+        <h2 id="agent-settings-title">Ajustes de Hermes / LLM</h2>
+      </div>
+      <button type="button" id="agent-settings-close" class="agent-settings-close" aria-label="Cerrar">×</button>
+    </header>
+    <form id="agent-settings-form" class="agent-settings-form">
+      <label>Motor del Agente (Crea con Agente)
+        <select id="agent-set-mode">
+          <option value="hermes">Hermes local (MCP solo medios · activa monitor Hermes)</option>
+          <option value="llm">API LLM directa (OpenAI / Gemini / Ollama / LM Studio)</option>
+        </select>
+      </label>
+      <label>Ruta del binario de Hermes
+        <input id="agent-set-hermes-bin" type="text" placeholder="hermes">
+        <small id="agent-set-hermes-status" class="agent-settings-hint"></small>
+      </label>
+      <label>URL del LLM remoto / local (OpenAI-compatible)
+        <input id="agent-set-llm-url" type="url" placeholder="https://generativelanguage.googleapis.com/v1beta/openai">
+      </label>
+      <label>Modelo LLM por defecto
+        <input id="agent-set-llm-model" type="text" placeholder="gemini-3.5-flash-lite">
+      </label>
+      <label>API Key (opcional · dejar vacío para conservar la actual)
+        <input id="agent-set-api-key" type="password" autocomplete="off" placeholder="••••••••••••••••">
+        <small id="agent-set-key-status" class="agent-settings-hint"></small>
+      </label>
+      <div class="agent-settings-footer">
+        <span id="agent-settings-msg" class="agent-settings-msg" role="status"></span>
+        <button type="submit" class="primary">Guardar ajustes</button>
+      </div>
+    </form>
+  </section>
+</div>
+<link rel="stylesheet" href="/assets/short-lower-thirds.css?v=20261211-lt2">
+<script src="/assets/short-lower-thirds.js?v=20261211-lt2"></script>
+<script src="/assets/short-controls-boot.js?v=20261223-h3dwd1"></script>
+<script src="/assets/control-fix.js?v=20261213-stable1"></script>
+<script src="/assets/model-selector-fix.js?v=20261124-4"></script>
+<script src="/assets/flux-prompt-fix.js?v=20261215-dolphin8b2"></script>
+<script src="/assets/duration-fix.js?v=20261124-1"></script>
+<script src="/assets/vae-fix.js?v=20261124-1"></script>
+<script src="/assets/cancel-and-gpu.js?v=20261213-precision1"></script>
+<script src="/assets/h3-identity.js?v=20261213-h3id1"></script>
+<script src="/assets/flow-hd.js?v=20261215-flowhd-ltx"></script>
+<script src="/assets/minimax-h3-dwd.js?v=20261223-h3dwd3"></script>
+<script src="/assets/image-options-rebuilt.js?v=20261125-image-options-6"></script>
+<script src="/assets/video-options-rebuilt.js?v=20261223-h3dwd1"></script>
+<script src="/assets/faymanlive-avatar.js?v=2"></script>
+<script src="/assets/faymanlive.js?v=5"></script>
+<script src="/assets/feyman-fluid.js?v=20261221-fr3"></script>
+<script src="/assets/inpaint-capas.js?v=20261221-fr20"></script>
+<script src="/assets/feyman-react.js?v=20261221-fr18"></script>
+<script src="/assets/settings.js?v=20261225-1"></script></body></html>

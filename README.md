@@ -43,3 +43,6 @@ No se incluyen pesos. Descarga los modelos para los que tengas autorización y c
 - `vendor/` — motores y workers incluidos
 - `scripts/` — herramientas de instalación y operación
 - `requirements/` — snapshots por entorno
+## Capturas
+
+Las imágenes de marca y una captura del editor se encuentran en `docs/screenshots/`. La captura del editor omite la franja de cuenta.

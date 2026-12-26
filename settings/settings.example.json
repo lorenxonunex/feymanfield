@@ -1,0 +1,32 @@
+{
+  "profile": {
+    "default_user": "default",
+    "display_name": ""
+  },
+  "services": {
+    "engine_urls": "http://127.0.0.1:42014",
+    "strata_url": "",
+    "mcp_public_url": "",
+    "youtube_redirect_uri": ""
+  },
+  "paths": {
+    "checkpoints_dir": "",
+    "loras_dir": "",
+    "pi_h3_models_dir": "",
+    "omnivoice_model_dir": "",
+    "prompt_model_path": ""
+  },
+  "agent": {
+    "mode": "hermes",
+    "hermes_bin": "hermes",
+    "llm_remote_url": "",
+    "llm_model_id": ""
+  },
+  "credentials": {
+    "youtube_client_id": "",
+    "youtube_client_secret": "",
+    "youtube_refresh_token": "",
+    "openai_api_key": "",
+    "mcp_bearer_token": ""
+  }
+}
